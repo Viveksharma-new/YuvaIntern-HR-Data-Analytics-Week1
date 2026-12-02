@@ -15,3 +15,9 @@ This repository contains the Week 1 deliverable for the HR Data Analyst Internsh
 ├── notebooks/
 │   └── week1_data_cleaning.ipynb    # Fully documented & executed data cleaning pipeline
 └── README.md
+```
+# How to Run
+```text 
+Bash
+pip install pandas numpy jupyter
+jupyter notebook notebooks/week1_data_cleaning.ipynb
