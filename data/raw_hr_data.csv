@@ -1,0 +1,1016 @@
+Employee_ID,Full_Name,Age,Gender,Department,Education,Hire_Date,Years_At_Company,Annual_Salary_INR,Performance_Score,Attrition
+EMP1001,Karan Gupta,44.0,Male,Finance ,Bachelor's,2017-12-29,6.0,1179154,4.0,No
+EMP1002,Meera Singh,49.0,Male,Human Resources,Master's,2023-01-24,7.0,864080,1.0,No
+EMP1003,Karan Das,47.0,male,Sales,Master's,2021-10-10,0.0,1427624,4.0,No
+EMP1004,Rohan Nair,46.0,Female,Finance,Bachelor's,2022-02-28,4.0,1277281,3.0,No
+EMP1005,Meera Singh,50.0,Female,Engineering,Diploma,2020-07-05,1.0,INR 1715431,3.0,No
+EMP1006,Sneha Joshi,40.0,Male,Marketing,Master's,2021-10-26,1.0,,3.0,No
+EMP1007,Meera Patel,54.0,F,Sales,Bachelor's,"Aug 23, 2016",14.0,"₹606,392",2.0,No
+EMP1008,Ananya Singh,57.0,Male,SALES,Diploma,2018-03-06,0.0,370968,4.0,No
+EMP1009,Priya Joshi,35.0,female,Operations,Bachelor's,"Jun 28, 2022",4.0,"₹1,632,993",3.0,Yes
+EMP1010,Ananya Verma,35.0,Male,Engg,bachelors,2021-01-27,1.0,1126230,3.0,No
+EMP1011,Vikram Sharma,56.0,Female,,Master's,26/02/2018,3.0,1308298,3.0,No
+EMP1012,Neha Kumar,51.0,Male,Finance ,Bachelor's,26/02/2015,2.0,"₹1,740,179",3.0,No
+EMP1013,Rahul Sharma,49.0,F,Human Resources,Master's,2018-04-19,2.0,1186624,2.0,No
+EMP1014,Neha Patel,38.0,male,Finance ,Master's,2015-05-24,1.0,943453,3.0,yes
+EMP1015,Karan Gupta,24.0,Male,Sales,Master's,2016-01-03,12.0,1204082,4.0,No
+EMP1016,Rahul Patel,37.0,Male,HR,bachelors,2019-01-22,5.0,1096470,1.0,Yes
+EMP1017,Vikram Patel,51.0,Male,SALES,Master's,"Sep 07, 2016",1.0,503329,1.0,No
+EMP1018,Karan Singh,50.0,Male,hr,Master's,17/12/2024,13.0,1499164,3.0,No
+EMP1019,Rahul Nair,36.0,F,Engineering,Diploma,2024-02-11,13.0,1764076,4.0,No
+EMP1020,Priya Gupta,46.0,M,HR,Master's,2023-11-02,7.0,1127110,3.0,No
+EMP1021,Rahul Verma,59.0,Female,Engg,Bachelor's,2019-05-08,7.0,1712392,3.0,
+EMP1022,Neha Mehta,,Female,Finance,Diploma,2021-10-25,12.0,1330812,3.0,No
+EMP1023,Neha Singh,44.0,Female,SALES,Bachelor's,23/03/2023,13.0,1082943,3.0,No
+EMP1024,Priya Gupta,46.0,Male,Engineering,Master's,2016-11-29,11.0,1682833,1.0,No
+EMP1025,Karan Joshi,28.0,Male,Marketing,Diploma,2022-09-24,4.0,1661414,4.0,No
+EMP1026,Rohan Sharma,43.0,Female,Human Resources,Master's,2017-08-02,9.0,"₹365,588",4.0,No
+EMP1027,Sneha Verma,38.0,female,Finance,Master's,2025-08-17,6.0,,3.0,No
+EMP1028,Meera Gupta,39.0,Male,Sales,Master's,11/07/2017,3.0,,4.0,Yes
+EMP1029,Priya Kumar,31.0,Male,HR,Bachelor's,2019-10-13,0.0,1116719,4.0,No
+EMP1030,Ananya Das,31.0,male,Engineering,Diploma,"Apr 13, 2026",10.0,595456,3.0,No
+EMP1031,Sneha Kumar,28.0,Non-Binary,Operations,Bachelor's,"Oct 24, 2022",1.0,1462949,3.0,No
+EMP1032,Priya Das,59.0,Male,engineering,Bachelor's,2019-04-09,9.0,880992,2.0,No
+EMP1033,Priya Das,48.0,M,Operations,Bachelor's,2017-12-19,9.0,"₹1,438,712",2.0,No
+EMP1034,Sneha Joshi,54.0,F,hr,Master's,08/09/2024,3.0,397361,4.0,No
+EMP1035,Karan Mehta,22.0,Male,Operations,Master's,"Mar 09, 2016",0.0,1195279,4.0,
+EMP1036,Meera Singh,55.0,Male,Marketing,PhD,05/01/2023,14.0,492513,5.0,Yes
+EMP1037,Priya Singh,25.0,Female,hr,Bachelor's,2017-12-25,12.0,1779626,4.0,No
+EMP1038,Meera Das,38.0,F,SALES,Bachelor's,"Feb 05, 2023",7.0,364677,3.0,No
+EMP1039,Rahul Mehta,25.0,Male,Human Resources,Bachelor's,2022-02-25,8.0,1662588,2.0,No
+EMP1040,Aarav Mehta,47.0,male,SALES,Bachelor's,23/06/2026,3.0,1727984,4.0,No
+EMP1041,Karan Mehta,25.0,male,engineering,Master's,"Apr 17, 2025",9.0,421939,3.0,No
+EMP1042,Meera Sharma,22.0,male,Engg,Bachelor's,2026-09-03,2.0,1676452,4.0,No
+EMP1043,Meera Joshi,28.0,Female,Human Resources,Bachelor's,"Sep 20, 2020",-2.0,,4.0,No
+EMP1044,Rohan Sharma,51.0,male,Operations,Bachelor's,2020-03-17,4.0,1109848,,No
+EMP1045,Meera Patel,30.0,M,,Bachelor's,"Jan 11, 2022",13.0,1158826,4.0,No
+EMP1046,Rohan Sharma,56.0,male,Engg,Bachelor's,2020-06-21,2.0,"₹1,759,277",,No
+EMP1047,Vikram Das,29.0,Female,Human Resources,Bachelor's,"Jul 12, 2023",9.0,1533750,4.0,Yes
+EMP1048,Karan Das,45.0,Female,Human Resources,Master's,2023-03-14,6.0,,4.0,No
+EMP1049,Rahul Nair,40.0,F,engineering,PhD,03/07/2020,10.0,472366,3.0,No
+EMP1050,Rahul Joshi,57.0,Male,Sales,Master's,2020-03-06,5.0,546164,4.0,No
+EMP1051,Priya Sharma,48.0,Female,Operations,bachelors,2017-04-10,0.0,1142644,3.0,Yes
+EMP1052,Karan Nair,53.0,Female,engineering,Bachelor's,2015-02-18,11.0,1173837,5.0,Yes
+EMP1053,Meera Singh,35.0,Male,Human Resources,Master's,12/07/2026,7.0,742776,1.0,No
+EMP1054,Rohan Joshi,39.0,male,Engineering,bachelors,2018-03-24,1.0,,3.0,No
+EMP1055,Ananya Patel,49.0,M,Engg,Bachelor's,2023-04-22,4.0,706440,3.0,No
+EMP1056,Aarav Patel,50.0,Male,engineering,Diploma,2015-03-12,8.0,1191618,4.0,No
+EMP1057,Vikram Patel,37.0,M,Sales,Bachelor's,"Mar 08, 2015",7.0,,3.0,No
+EMP1058,Aarav Singh,56.0,Male,HR,Bachelor's,2019-11-13,1.0,"₹1,783,865",3.0,No
+EMP1059,Neha Nair,52.0,Male,SALES,Bachelor's,2021-02-06,8.0,884820,3.0,No
+EMP1060,Karan Mehta,25.0,Female,Human Resources,Master's,2019-11-25,4.0,560126,5.0,No
+EMP1061,Neha Das,58.0,Male,Operations,Master's,2016-09-04,9.0,1339516,3.0,No
+EMP1062,Rohan Nair,,Female,Finance ,Master's,2020-03-01,13.0,1385340,2.0,No
+EMP1063,Aarav Gupta,47.0,Female,HR,Bachelor's,2019-06-11,5.0,1614927,4.0,Yes
+EMP1064,Sneha Singh,25.0,F,hr,Bachelor's,"Nov 27, 2016",12.0,1727260,3.0,No
+EMP1065,Karan Nair,51.0,Female,Finance,Bachelor's,22/05/2018,2.0,453021,5.0,No
+EMP1066,Sneha Nair,51.0,Male,Sales,Bachelor's,2021-08-03,12.0,1139703,2.0,No
+EMP1067,Rohan Kumar,43.0,Female,Finance ,Diploma,2015-09-06,2.0,350209,4.0,Yes
+EMP1068,Priya Das,32.0,Male,Finance,Bachelor's,29/09/2016,9.0,572071,3.0,No
+EMP1069,Rahul Singh,23.0,male,Sales,PhD,2017-08-07,7.0,1382345,3.0,No
+EMP1070,Ananya Gupta,33.0,F,Operations,PhD,19/03/2020,10.0,1156409,,No
+EMP1071,Neha Nair,51.0,Male,Engineering,Bachelor's,2024-10-27,9.0,"₹1,603,790",3.0,No
+EMP1072,Rahul Nair,57.0,M,Operations,Master's,2018-01-16,9.0,"₹1,508,496",4.0,No
+EMP1073,Aarav Sharma,39.0,Female,SALES,Bachelor's,2015-06-25,14.0,1788876,3.0,No
+EMP1074,Rahul Mehta,47.0,F,HR,Bachelor's,"Dec 23, 2016",11.0,711732,3.0,No
+EMP1075,Sneha Mehta,28.0,Female,Engg,Bachelor's,2025-07-09,1.0,1729404,3.0,No
+EMP1076,Rohan Nair,22.0,Male,Sales,Master's,2025-01-22,10.0,,5.0,No
+EMP1077,Ananya Joshi,47.0,Female,Operations,Bachelor's,2020-05-01,11.0,1260294,3.0,No
+EMP1078,Rahul Singh,44.0,Male,,Master's,03/12/2016,11.0,1666327,3.0,No
+EMP1079,Aarav Patel,47.0,Female,SALES,Master's,"Oct 29, 2020",1.0,566194,3.0,
+EMP1080,Neha Joshi,27.0,female,Human Resources,Bachelor's,2017-07-15,12.0,706930,3.0,No
+EMP1081,Ananya Joshi,27.0,Female,hr,Master's,2026-08-04,4.0,738550,3.0,No
+EMP1082,Rahul Gupta,29.0,F,HR,Master's,"Aug 05, 2024",5.0,533011,5.0,No
+EMP1083,Aarav Sharma,45.0,Male,SALES,Bachelor's,2021-11-22,11.0,1023954,3.0,No
+EMP1084,Neha Gupta,43.0,Female,SALES,Bachelor's,2021-07-25,1.0,357399,4.0,yes
+EMP1085,Karan Verma,40.0,Female,Operations,Master's,2018-02-23,14.0,1292621,2.0,No
+EMP1086,Rohan Sharma,58.0,Male,Engineering,Bachelor's,03/04/2024,4.0,448662,4.0,No
+EMP1087,Vikram Sharma,39.0,F,Finance,Master's,2020-02-22,6.0,1694337,5.0,yes
+EMP1088,Meera Sharma,52.0,Male,hr,Bachelor's,07/06/2018,9.0,1012858,3.0,Yes
+EMP1089,Aarav Verma,58.0,Female,HR,Bachelor's,2019-01-23,9.0,1122592,5.0,No
+EMP1090,Priya Kumar,51.0,Female,Human Resources,Bachelor's,2015-11-06,7.0,1266283,,No
+EMP1091,Karan Singh,54.0,Female,Human Resources,Bachelor's,27/10/2025,11.0,"₹723,221",5.0,No
+EMP1092,Aarav Sharma,31.0,Male,engineering,Master's,2023-05-08,6.0,1384023,4.0,No
+EMP1093,Rohan Verma,58.0,Female,SALES,Bachelor's,2019-04-14,7.0,"₹1,146,060",3.0,No
+EMP1094,Vikram Das,33.0,Female,Sales,Master's,09/02/2019,13.0,743545,3.0,
+EMP1095,Ananya Nair,51.0,F,Engineering,Diploma,"Jan 16, 2015",11.0,"₹650,763",3.0,
+EMP1096,Sneha Nair,48.0,M,hr,Master's,"Aug 28, 2016",8.0,1405608,2.0,No
+EMP1097,Meera Sharma,30.0,Male,Operations,Master's,"Oct 13, 2018",14.0,1698754,2.0,No
+EMP1098,Ananya Joshi,42.0,Female,Human Resources,Bachelor's,"Apr 06, 2024",4.0,976946,2.0,No
+EMP1099,Vikram Gupta,110.0,M,HR,Bachelor's,2017-06-13,12.0,1257555,3.0,Yes
+EMP1100,Priya Kumar,50.0,Female,engineering,Master's,2019-04-17,4.0,397850,4.0,No
+EMP1101,Ananya Sharma,12.0,Female,HR,Bachelor's,18/02/2016,10.0,629916,2.0,No
+EMP1102,Rahul Kumar,36.0,F,Engineering,Master's,2026-04-13,9.0,698249,2.0,No
+EMP1103,Rohan Gupta,23.0,Female,Sales,Bachelor's,27/06/2020,3.0,"₹784,895",4.0,Yes
+EMP1104,Sneha Patel,39.0,Female,engineering,Master's,12/11/2015,12.0,1336275,3.0,No
+EMP1105,Neha Patel,24.0,Male,engineering,Diploma,2023-05-14,8.0,"₹354,576",2.0,Yes
+EMP1106,Rohan Gupta,28.0,Male,Finance,Diploma,"Jan 24, 2020",4.0,1760124,3.0,NO
+EMP1107,Karan Gupta,39.0,Male,hr,Master's,2020-05-07,13.0,784848,5.0,No
+EMP1108,Rahul Sharma,59.0,Male,engineering,Master's,2016-01-24,1.0,1646868,4.0,No
+EMP1109,Meera Nair,58.0,Female,Marketing,Master's,"Aug 01, 2022",14.0,1160586,3.0,No
+EMP1110,Priya Joshi,54.0,Female,Finance,Master's,2023-05-05,9.0,1677885,4.0,NO
+EMP1111,Aarav Mehta,52.0,Female,Finance,Bachelor's,2021-08-12,7.0,364439,3.0,No
+EMP1112,Rahul Verma,32.0,Female,Engineering,Bachelor's,2021-07-17,14.0,1778931,4.0,No
+EMP1113,Karan Das,25.0,Non-Binary,Marketing,Bachelor's,31/10/2015,6.0,1617699,4.0,No
+EMP1114,Rohan Nair,39.0,Female,Engg,bachelors,02/02/2017,7.0,1113445,4.0,NO
+EMP1115,Neha Mehta,25.0,Female,HR,Bachelor's,27/05/2020,50.0,1698483,3.0,Yes
+EMP1116,Sneha Sharma,55.0,Female,Sales,Master's,26/03/2017,2.0,466189,1.0,No
+EMP1117,Priya Sharma,50.0,M,Finance ,Master's,2017-05-27,14.0,1508866,3.0,NO
+EMP1118,Vikram Singh,45.0,Male,HR,Master's,"May 15, 2021",14.0,1331598,4.0,No
+EMP1119,Karan Mehta,43.0,M,engineering,Master's,"Aug 26, 2021",3.0,1155896,3.0,Yes
+EMP1120,Rahul Patel,23.0,F,Sales,Bachelor's,2020-08-22,4.0,1309540,4.0,No
+EMP1121,Rohan Patel,27.0,Female,Human Resources,Master's,2019-04-29,5.0,473980,5.0,No
+EMP1122,Sneha Joshi,46.0,Male,,PhD,"Aug 26, 2026",0.0,577021,3.0,No
+EMP1123,Ananya Joshi,42.0,male,Human Resources,Bachelor's,"Jan 10, 2021",3.0,1038630,4.0,N
+EMP1124,Aarav Joshi,37.0,Female,Marketing,Bachelor's,"Nov 06, 2024",10.0,,4.0,No
+EMP1125,Sneha Sharma,52.0,Male,Human Resources,Master's,"Apr 18, 2018",11.0,1091165,5.0,Yes
+EMP1126,Meera Gupta,35.0,M,Operations,PhD,2021-08-21,9.0,381541,5.0,N
+EMP1127,Ananya Joshi,,F,hr,Bachelor's,11/08/2025,12.0,1734265,4.0,No
+EMP1128,Sneha Patel,53.0,M,HR,Master's,2022-09-24,4.0,825759,3.0,No
+EMP1129,Rahul Patel,49.0,Male,Finance ,PhD,2023-12-30,6.0,INR 1097358,4.0,No
+EMP1130,Rahul Verma,30.0,Female,Operations,Bachelor's,25/08/2020,12.0,479188,2.0,No
+EMP1131,Priya Verma,43.0,F,Engineering,bachelors,2020-06-02,4.0,558150,4.0,Yes
+EMP1132,Ananya Patel,53.0,Female,,Master's,29/07/2023,12.0,826186,5.0,Yes
+EMP1133,Rahul Gupta,26.0,Male,Human Resources,Master's,2023-06-20,12.0,"₹569,073",3.0,No
+EMP1134,Aarav Gupta,44.0,M,engineering,Master's,2025-01-12,0.0,"₹830,620",4.0,No
+EMP1135,Aarav Singh,26.0,male,Engg,Bachelor's,2021-05-25,10.0,,3.0,No
+EMP1136,Sneha Joshi,53.0,Female,SALES,Bachelor's,2024-11-23,6.0,"₹1,091,196",3.0,N
+EMP1137,Meera Nair,31.0,Female,Finance ,Bachelor's,2016-05-12,7.0,1018795,3.0,No
+EMP1138,Rohan Sharma,36.0,Male,Human Resources,Bachelor's,2025-06-14,12.0,1075010,4.0,No
+EMP1139,Aarav Patel,28.0,F,Engg,Bachelor's,"May 12, 2015",6.0,1051696,5.0,No
+EMP1140,Ananya Nair,50.0,Male,Sales,Diploma,2017-05-07,10.0,,5.0,No
+EMP1141,Ananya Kumar,24.0,M,HR,PhD,2016-06-04,13.0,1174341,3.0,No
+EMP1142,Ananya Patel,40.0,Male,Finance,Master's,2015-01-30,12.0,943775,4.0,No
+EMP1143,Ananya Joshi,31.0,M,hr,Diploma,19/04/2024,14.0,1288972,4.0,yes
+EMP1144,Priya Singh,49.0,Female,,Master's,2018-06-14,3.0,835825,3.0,N
+EMP1145,Aarav Sharma,50.0,Female,engineering,Bachelor's,08/04/2019,7.0,INR 659799,2.0,No
+EMP1146,Vikram Patel,36.0,Male,Marketing,Bachelor's,16/01/2015,14.0,777557,3.0,No
+EMP1147,Sneha Patel,56.0,Female,engineering,Master's,2024-11-14,-2.0,1069542,5.0,No
+EMP1148,Aarav Sharma,27.0,Male,Engg,Master's,2019-05-27,9.0,"₹1,450,362",4.0,Yes
+EMP1149,Vikram Kumar,33.0,Female,engineering,Bachelor's,"Aug 18, 2024",8.0,INR 418304,4.0,No
+EMP1150,Rohan Mehta,59.0,F,HR,Master's,09/07/2020,11.0,715750,3.0,No
+EMP1151,Vikram Joshi,34.0,Male,engineering,Bachelor's,14/10/2024,11.0,"₹1,576,162",4.0,No
+EMP1152,Aarav Singh,50.0,Female,Finance ,Master's,2019-10-10,9.0,834103,1.0,No
+EMP1153,Rohan Sharma,40.0,M,Finance,PhD,2025-05-19,4.0,"₹405,107",3.0,No
+EMP1154,Sneha Singh,24.0,Male,engineering,Master's,2024-12-13,0.0,872058,4.0,No
+EMP1155,Karan Sharma,,M,Finance,bachelors,2017-12-24,11.0,1643767,2.0,No
+EMP1156,Rohan Verma,29.0,Female,Human Resources,PhD,2018-09-23,8.0,700041,4.0,N
+EMP1157,Rahul Das,41.0,Female,Engineering,Diploma,26/03/2024,11.0,1471153,3.0,Yes
+EMP1158,Ananya Das,25.0,Male,HR,Diploma,2016-04-20,4.0,1089663,4.0,No
+EMP1159,Rohan Joshi,42.0,Female,Engineering,PhD,13/07/2018,5.0,754062,3.0,No
+EMP1160,Meera Verma,24.0,Female,Human Resources,Master's,25/11/2015,3.0,610933,3.0,No
+EMP1161,Ananya Nair,29.0,Female,HR,Bachelor's,2026-01-27,5.0,INR 632068,2.0,No
+EMP1162,Priya Das,44.0,Female,Engg,Bachelor's,14/01/2020,11.0,"₹1,771,913",1.0,No
+EMP1163,Priya Das,37.0,Female,Engg,Master's,2018-04-01,7.0,1019242,5.0,No
+EMP1164,Aarav Joshi,34.0,Male,Finance,Bachelor's,07/05/2024,2.0,1354059,3.0,NO
+EMP1165,Aarav Mehta,24.0,Male,Human Resources,Bachelor's,2024-09-06,4.0,1399671,4.0,No
+EMP1166,Ananya Nair,30.0,female,Finance,bachelors,2019-11-09,1.0,716349,5.0,No
+EMP1167,Neha Nair,35.0,Male,hr,Diploma,25/08/2020,13.0,1378719,3.0,No
+EMP1168,Neha Patel,34.0,female,engineering,PhD,2020-01-19,1.0,1071975,3.0,No
+EMP1169,Priya Mehta,28.0,Female,SALES,Bachelor's,"Jan 02, 2022",12.0,838409,4.0,No
+EMP1170,Meera Das,36.0,Male,hr,Bachelor's,2018-06-16,6.0,,5.0,No
+EMP1171,Karan Mehta,28.0,Male,engineering,Bachelor's,2024-01-05,9.0,401999,5.0,No
+EMP1172,Sneha Gupta,59.0,Male,HR,Bachelor's,2017-10-15,12.0,1679064,3.0,No
+EMP1173,Aarav Joshi,55.0,F,Finance,Bachelor's,2019-11-25,9.0,551587,4.0,No
+EMP1174,Rohan Nair,43.0,M,HR,Bachelor's,2024-08-25,13.0,613356,2.0,NO
+EMP1175,Priya Verma,45.0,M,Operations,Diploma,05/08/2024,10.0,490073,5.0,No
+EMP1176,Karan Kumar,58.0,Male,Operations,Master's,17/03/2017,9.0,1477360,5.0,Yes
+EMP1177,Rohan Mehta,22.0,Male,Operations,Bachelor's,"Apr 20, 2022",5.0,"₹1,235,155",3.0,No
+EMP1178,Neha Kumar,31.0,male,HR,Bachelor's,"Feb 09, 2016",3.0,INR 693288,3.0,Yes
+EMP1179,Neha Das,37.0,Male,engineering,Master's,2016-08-16,4.0,905656,2.0,Yes
+EMP1180,Ananya Sharma,29.0,Female,Operations,Bachelor's,24/10/2025,0.0,1459736,3.0,No
+EMP1181,Sneha Das,46.0,M,Human Resources,Diploma,2026-03-31,6.0,1031214,4.0,No
+EMP1182,Ananya Kumar,33.0,M,Marketing,Bachelor's,25/12/2023,7.0,622859,3.0,No
+EMP1183,Vikram Sharma,46.0,male,engineering,Bachelor's,2021-01-21,8.0,933072,2.0,No
+EMP1184,Meera Singh,38.0,M,Operations,Bachelor's,"Mar 23, 2019",7.0,741337,3.0,No
+EMP1185,Vikram Nair,47.0,Non-Binary,Sales,Bachelor's,05/09/2016,4.0,1760364,5.0,No
+EMP1186,Sneha Kumar,35.0,Female,Engg,Master's,"May 18, 2017",2.0,1425373,4.0,No
+EMP1187,Sneha Patel,57.0,Male,Engg,Master's,22/03/2017,9.0,INR 1708293,3.0,No
+EMP1188,Karan Joshi,44.0,Female,hr,Master's,"Dec 28, 2019",10.0,912193,3.0,No
+EMP1189,Sneha Verma,27.0,Male,Engg,Bachelor's,09/06/2026,8.0,1289077,5.0,Yes
+EMP1190,Neha Patel,26.0,Male,engineering,Master's,2019-10-11,14.0,1003939,4.0,Yes
+EMP1191,Aarav Joshi,46.0,female,Finance ,Master's,2021-03-06,5.0,678206,3.0,No
+EMP1192,Rohan Das,39.0,Female,Finance,Diploma,2026-01-25,14.0,1704183,2.0,No
+EMP1193,Karan Das,34.0,Non-Binary,,Bachelor's,2025-01-15,4.0,449596,2.0,Yes
+EMP1194,Vikram Das,35.0,male,Marketing,Bachelor's,2016-06-05,12.0,"₹1,231,450",2.0,No
+EMP1195,Vikram Nair,49.0,Female,engineering,Master's,2019-03-06,2.0,1396072,3.0,NO
+EMP1196,Rahul Singh,39.0,Male,SALES,Master's,2019-01-09,5.0,1024502,5.0,No
+EMP1197,Aarav Das,49.0,Male,Finance,Bachelor's,"Apr 29, 2022",2.0,1161536,3.0,No
+EMP1198,Neha Sharma,48.0,Female,Sales,Bachelor's,"Feb 22, 2019",9.0,358625,4.0,No
+EMP1199,Priya Kumar,53.0,M,Engg,Bachelor's,2018-12-22,11.0,1699919,3.0,No
+EMP1200,Rahul Joshi,30.0,Female,Finance,Diploma,2024-05-23,5.0,1781445,4.0,N
+EMP1201,Vikram Sharma,53.0,Female,Engg,Bachelor's,2023-03-27,3.0,759142,4.0,NO
+EMP1202,Karan Singh,41.0,Male,hr,Diploma,2023-07-22,14.0,643362,3.0,No
+EMP1203,Ananya Nair,49.0,Female,Finance,Master's,20/10/2019,1.0,704060,3.0,No
+EMP1204,Rohan Das,54.0,Female,Operations,Diploma,2019-06-01,7.0,1521758,4.0,No
+EMP1205,Rohan Singh,25.0,Male,Engg,PhD,2023-12-20,3.0,INR 1431781,2.0,No
+EMP1206,Ananya Mehta,55.0,Female,Sales,Bachelor's,"Jul 09, 2016",8.0,1507660,3.0,No
+EMP1207,Vikram Sharma,24.0,Female,Operations,Diploma,22/08/2026,6.0,379717,3.0,No
+EMP1208,Sneha Singh,47.0,Male,Engineering,Bachelor's,2020-08-11,11.0,1243724,5.0,NO
+EMP1209,Neha Das,,Female,HR,Diploma,04/04/2017,1.0,1292639,3.0,Yes
+EMP1210,Vikram Nair,27.0,Non-Binary,HR,Master's,2022-10-20,3.0,1341993,4.0,No
+EMP1211,Sneha Sharma,37.0,Male,Sales,Bachelor's,2023-04-19,4.0,1699282,3.0,yes
+EMP1212,Vikram Nair,45.0,Female,SALES,Master's,2017-12-17,2.0,INR 370169,4.0,yes
+EMP1213,Neha Das,51.0,Male,Engineering,bachelors,2024-02-08,8.0,1327362,3.0,No
+EMP1214,Ananya Singh,34.0,Female,hr,Bachelor's,2016-05-07,12.0,1158036,,No
+EMP1215,Sneha Verma,26.0,Female,Sales,Master's,2015-03-16,4.0,701814,3.0,No
+EMP1216,Sneha Das,46.0,Male,Operations,Master's,11/03/2023,1.0,"₹726,749",4.0,No
+EMP1217,Neha Patel,41.0,Male,HR,PhD,14/03/2024,10.0,1749458,4.0,NO
+EMP1218,Neha Sharma,39.0,Female,HR,Bachelor's,2016-01-06,2.0,1792476,3.0,yes
+EMP1219,Meera Singh,39.0,male,HR,Bachelor's,2015-11-25,13.0,1002428,2.0,No
+EMP1220,Sneha Joshi,23.0,Female,Operations,Bachelor's,26/11/2019,14.0,452537,2.0,Yes
+EMP1221,Karan Verma,31.0,Male,Human Resources,Master's,2017-02-15,8.0,985589,1.0,
+EMP1222,Aarav Gupta,33.0,F,Sales,Bachelor's,"Jul 15, 2020",6.0,620151,4.0,yes
+EMP1223,Meera Verma,34.0,Female,engineering,Diploma,02/04/2018,1.0,1251347,3.0,No
+EMP1224,Rohan Sharma,32.0,F,hr,Bachelor's,2019-02-12,8.0,,3.0,No
+EMP1225,Aarav Patel,40.0,Male,HR,Master's,2024-01-05,13.0,,4.0,No
+EMP1226,Vikram Patel,56.0,Female,Engg,Bachelor's,2024-02-08,3.0,1702507,3.0,No
+EMP1227,Aarav Sharma,47.0,Female,Sales,Bachelor's,2015-07-07,12.0,1186014,3.0,Yes
+EMP1228,Meera Das,35.0,M,Marketing,Bachelor's,2018-04-29,8.0,1103158,3.0,No
+EMP1229,Priya Patel,,male,,Bachelor's,31/12/2023,14.0,"₹1,142,214",5.0,NO
+EMP1230,Priya Patel,22.0,Male,Human Resources,Master's,2024-06-08,12.0,941058,4.0,yes
+EMP1231,Karan Sharma,43.0,Female,Sales,Diploma,2018-01-14,1.0,1629372,4.0,No
+EMP1232,Neha Joshi,44.0,Female,hr,Master's,2021-11-26,14.0,1165636,3.0,Yes
+EMP1233,Neha Das,40.0,Male,Human Resources,bachelors,2025-08-15,11.0,798402,4.0,No
+EMP1234,Neha Verma,39.0,Female,hr,Diploma,2016-06-14,9.0,702699,2.0,No
+EMP1235,Rohan Mehta,110.0,male,Sales,Master's,2017-12-06,11.0,566096,,No
+EMP1236,Karan Gupta,49.0,Male,engineering,PhD,2023-08-03,3.0,1108019,1.0,yes
+EMP1237,Neha Singh,49.0,female,Marketing,Master's,20/08/2017,4.0,631833,3.0,No
+EMP1238,Priya Joshi,54.0,F,hr,Bachelor's,2018-11-06,1.0,695395,3.0,Yes
+EMP1239,Sneha Mehta,40.0,Female,Human Resources,Master's,04/08/2023,9.0,1586968,3.0,yes
+EMP1240,Vikram Mehta,49.0,Male,Human Resources,Bachelor's,2016-05-31,0.0,1331730,1.0,NO
+EMP1241,Sneha Das,58.0,Female,hr,Master's,2023-08-31,6.0,1767285,3.0,Yes
+EMP1242,Vikram Mehta,47.0,male,Finance ,Master's,2019-01-31,9.0,1437288,4.0,No
+EMP1243,Meera Patel,56.0,Male,Sales,Bachelor's,06/02/2025,0.0,1131675,3.0,No
+EMP1244,Aarav Patel,55.0,male,Finance ,Bachelor's,2026-07-30,10.0,586502,4.0,No
+EMP1245,Sneha Verma,56.0,Female,SALES,Diploma,2016-08-13,10.0,1594925,3.0,No
+EMP1246,Aarav Nair,37.0,Female,Sales,Master's,2019-03-24,7.0,INR 1710352,4.0,No
+EMP1247,Meera Nair,59.0,M,hr,Bachelor's,2023-05-15,2.0,"₹1,305,535",3.0,NO
+EMP1248,Vikram Sharma,12.0,Female,Engineering,Master's,2021-01-15,13.0,372551,3.0,No
+EMP1249,Karan Nair,44.0,F,hr,Master's,22/02/2024,9.0,INR 1446644,3.0,Yes
+EMP1250,Rahul Patel,43.0,M,Finance ,Master's,2022-06-01,5.0,443608,4.0,No
+EMP1251,Rahul Sharma,37.0,Female,engineering,bachelors,12/01/2026,6.0,909849,,No
+EMP1252,Aarav Gupta,49.0,F,hr,Master's,2017-01-17,9.0,1532540,3.0,No
+EMP1253,Rahul Kumar,56.0,male,hr,Bachelor's,11/03/2017,0.0,636539,3.0,No
+EMP1254,Rohan Sharma,29.0,M,engineering,PhD,06/02/2019,13.0,INR 597652,4.0,No
+EMP1255,Sneha Mehta,43.0,Female,hr,Diploma,2018-10-11,5.0,1302155,4.0,No
+EMP1256,Rohan Mehta,42.0,Female,HR,Bachelor's,10/11/2016,6.0,601227,3.0,No
+EMP1257,Karan Gupta,47.0,Female,Engineering,Bachelor's,"Apr 28, 2025",5.0,678477,3.0,
+EMP1258,Rohan Das,,male,Engg,Bachelor's,2024-02-25,3.0,"₹816,961",3.0,No
+EMP1259,Vikram Singh,46.0,Non-Binary,Engineering,Master's,2017-06-15,0.0,849755,4.0,No
+EMP1260,Rohan Mehta,22.0,Male,Operations,Master's,27/03/2019,10.0,"₹1,054,666",3.0,No
+EMP1261,Sneha Singh,27.0,Male,Marketing,Master's,2023-07-24,8.0,1100310,5.0,No
+EMP1262,Sneha Singh,44.0,Female,hr,Diploma,2016-11-14,3.0,1342657,3.0,NO
+EMP1263,Karan Mehta,44.0,Male,HR,Master's,"Jul 19, 2018",6.0,"₹477,192",3.0,NO
+EMP1264,Karan Singh,44.0,Male,Sales,Bachelor's,2018-10-17,6.0,,3.0,No
+EMP1265,Neha Das,53.0,Male,hr,Bachelor's,31/07/2017,1.0,1728148,5.0,No
+EMP1266,Karan Das,51.0,Male,Finance ,Bachelor's,25/12/2023,0.0,1297258,4.0,No
+EMP1267,Vikram Patel,34.0,Male,HR,Bachelor's,"Oct 30, 2017",7.0,,3.0,No
+EMP1268,Karan Verma,39.0,female,engineering,Master's,2022-08-18,7.0,812176,4.0,No
+EMP1269,Rahul Das,44.0,Male,HR,Diploma,2021-02-11,6.0,1132780,3.0,yes
+EMP1270,Neha Sharma,36.0,Female,Operations,Bachelor's,2024-12-24,13.0,"₹588,826",3.0,NO
+EMP1271,Ananya Nair,54.0,Female,engineering,Master's,2019-06-09,14.0,1100782,3.0,No
+EMP1272,Meera Das,42.0,F,SALES,Master's,2024-09-05,14.0,831809,3.0,No
+EMP1273,Rahul Verma,44.0,Male,Engg,Bachelor's,2023-10-11,14.0,1584832,3.0,No
+EMP1274,Neha Verma,48.0,F,Finance,Bachelor's,2022-11-22,14.0,1342934,5.0,No
+EMP1275,Vikram Singh,39.0,Female,HR,Bachelor's,2015-06-20,7.0,522905,3.0,Yes
+EMP1276,Ananya Patel,45.0,Female,Human Resources,Bachelor's,03/04/2019,2.0,743781,5.0,No
+EMP1277,Meera Sharma,28.0,Female,Finance ,Diploma,02/09/2025,10.0,1416978,3.0,No
+EMP1278,Ananya Gupta,41.0,Female,hr,Bachelor's,15/05/2019,1.0,1572493,4.0,No
+EMP1279,Aarav Nair,48.0,Male,Finance ,Bachelor's,"Jun 12, 2019",6.0,1411410,3.0,No
+EMP1280,Rahul Gupta,27.0,Female,Engineering,Master's,2026-04-15,7.0,942138,2.0,Yes
+EMP1281,Sneha Kumar,48.0,Female,Finance,bachelors,"Dec 27, 2017",0.0,387180,3.0,No
+EMP1282,Rohan Kumar,30.0,Female,Engineering,Bachelor's,"Oct 08, 2022",11.0,1795675,2.0,No
+EMP1283,Karan Das,52.0,Non-Binary,SALES,Bachelor's,2016-02-12,9.0,INR 983976,4.0,Yes
+EMP1284,Neha Patel,42.0,Male,Finance,Bachelor's,2026-06-01,8.0,1605235,3.0,No
+EMP1285,Karan Patel,47.0,Non-Binary,Finance,Bachelor's,2016-11-10,14.0,1767240,4.0,
+EMP1286,Priya Das,34.0,Male,Engineering,Bachelor's,2015-08-25,12.0,1525711,3.0,No
+EMP1287,Sneha Joshi,44.0,Male,engineering,Master's,2022-08-06,14.0,504195,3.0,No
+EMP1288,Rahul Nair,41.0,Male,Operations,Bachelor's,2024-05-30,10.0,947726,3.0,No
+EMP1289,Aarav Patel,58.0,Male,Engineering,Bachelor's,11/03/2024,3.0,985779,5.0,N
+EMP1290,Rahul Sharma,49.0,Female,Finance ,PhD,2022-11-17,13.0,872741,4.0,No
+EMP1291,Rahul Joshi,38.0,Male,engineering,Bachelor's,2021-08-20,11.0,760789,3.0,No
+EMP1292,Aarav Kumar,49.0,Male,Finance ,Bachelor's,"Aug 14, 2023",13.0,707054,3.0,No
+EMP1293,Vikram Kumar,23.0,F,Operations,Bachelor's,2017-10-29,3.0,1455070,2.0,No
+EMP1294,Neha Singh,46.0,Female,SALES,bachelors,"Oct 25, 2022",2.0,755504,5.0,No
+EMP1295,Ananya Singh,12.0,Female,hr,Bachelor's,2023-01-19,5.0,1339924,4.0,yes
+EMP1296,Vikram Gupta,32.0,F,Operations,Diploma,"Feb 18, 2025",0.0,729989,3.0,No
+EMP1297,Rohan Patel,59.0,Female,Marketing,Master's,2026-02-22,5.0,1081455,,No
+EMP1298,Sneha Mehta,27.0,Male,Sales,Bachelor's,2023-07-30,1.0,1453248,2.0,NO
+EMP1299,Priya Mehta,32.0,M,engineering,bachelors,2024-06-22,8.0,419224,5.0,Yes
+EMP1300,Aarav Sharma,35.0,Female,SALES,Bachelor's,07/04/2020,1.0,1379922,3.0,No
+EMP1301,Vikram Kumar,23.0,Male,Marketing,Bachelor's,"Sep 25, 2016",6.0,584745,4.0,No
+EMP1302,Ananya Patel,24.0,Female,Human Resources,PhD,2026-03-27,11.0,404796,3.0,No
+EMP1303,Karan Mehta,56.0,Male,SALES,Master's,"Oct 24, 2018",0.0,1784497,4.0,Yes
+EMP1304,Neha Joshi,54.0,Male,Engineering,Master's,2024-06-08,11.0,616167,4.0,No
+EMP1305,Ananya Joshi,45.0,Female,Engineering,Bachelor's,26/06/2023,6.0,1087996,4.0,No
+EMP1306,Vikram Joshi,40.0,Female,Operations,Bachelor's,03/03/2015,4.0,1566383,4.0,No
+EMP1307,Neha Gupta,39.0,Female,Sales,Master's,2021-10-05,7.0,913506,4.0,No
+EMP1308,Neha Joshi,45.0,Female,SALES,Bachelor's,2019-12-23,3.0,1279717,2.0,No
+EMP1309,Neha Verma,56.0,Male,Engg,Bachelor's,"Sep 24, 2016",14.0,865729,3.0,Yes
+EMP1310,Vikram Mehta,22.0,Male,hr,Bachelor's,"Feb 11, 2022",11.0,1628342,,No
+EMP1311,Sneha Kumar,57.0,F,Operations,Bachelor's,"Jun 13, 2024",14.0,1164892,5.0,Yes
+EMP1312,Aarav Mehta,46.0,Female,Engineering,Diploma,"Jul 24, 2018",9.0,1201112,3.0,NO
+EMP1313,Aarav Singh,55.0,Male,Sales,Bachelor's,2022-04-07,6.0,1429593,4.0,No
+EMP1314,Sneha Patel,46.0,Female,hr,bachelors,25/12/2018,-2.0,1366040,4.0,No
+EMP1315,Ananya Verma,37.0,Male,SALES,Bachelor's,2018-02-12,4.0,704182,3.0,No
+EMP1316,Rohan Singh,55.0,male,SALES,Master's,"Sep 28, 2023",3.0,1298494,3.0,No
+EMP1317,Rahul Verma,50.0,Male,Finance,Bachelor's,2021-01-19,14.0,INR 893803,3.0,No
+EMP1318,Neha Joshi,40.0,Female,Sales,Bachelor's,2025-04-17,6.0,750850,3.0,No
+EMP1319,Priya Singh,44.0,Female,Marketing,Bachelor's,2023-04-18,11.0,558106,3.0,No
+EMP1320,Karan Joshi,,Male,Engineering,Bachelor's,2018-09-22,4.0,1296881,1.0,No
+EMP1321,Aarav Kumar,46.0,F,Engg,Master's,2021-08-23,4.0,1169433,4.0,Yes
+EMP1322,Aarav Verma,37.0,M,SALES,bachelors,"Sep 08, 2026",14.0,1070566,5.0,No
+EMP1323,Aarav Singh,30.0,Male,Engg,Master's,05/03/2015,0.0,1702935,3.0,No
+EMP1324,Neha Mehta,22.0,Male,SALES,Bachelor's,2018-09-07,1.0,954008,3.0,Yes
+EMP1325,Ananya Sharma,40.0,Male,Engineering,Bachelor's,01/09/2017,4.0,"₹639,258",1.0,No
+EMP1326,Aarav Verma,54.0,Male,hr,Bachelor's,24/05/2026,12.0,1249574,,No
+EMP1327,Rahul Patel,55.0,Female,HR,Master's,2024-12-07,2.0,1022633,4.0,Yes
+EMP1328,Aarav Singh,37.0,Female,hr,Master's,2019-06-11,13.0,,2.0,No
+EMP1329,Karan Kumar,39.0,Female,SALES,Diploma,"Apr 02, 2016",12.0,"₹916,967",3.0,No
+EMP1330,Aarav Singh,55.0,Male,Finance ,Bachelor's,13/02/2024,1.0,1661147,4.0,No
+EMP1331,Vikram Kumar,,Male,HR,Master's,2019-10-07,13.0,940555,4.0,Yes
+EMP1332,Rohan Singh,27.0,Male,Marketing,Bachelor's,15/04/2023,13.0,"₹350,799",1.0,No
+EMP1333,Karan Singh,42.0,M,HR,Master's,2020-05-08,3.0,"₹1,716,379",4.0,No
+EMP1334,Vikram Singh,27.0,Female,Engg,Master's,2015-10-07,3.0,888769,3.0,No
+EMP1335,Neha Das,53.0,Male,Sales,Master's,2021-07-19,3.0,637555,3.0,No
+EMP1336,Rohan Sharma,52.0,Female,Engg,Master's,2017-11-06,3.0,997302,4.0,No
+EMP1337,Vikram Mehta,31.0,F,Operations,Bachelor's,19/08/2017,2.0,"₹758,177",4.0,NO
+EMP1338,Aarav Patel,,male,Engg,Master's,"Jul 12, 2025",12.0,864111,3.0,No
+EMP1339,Sneha Sharma,39.0,Female,Marketing,Bachelor's,2018-05-02,11.0,1450266,5.0,No
+EMP1340,Aarav Joshi,45.0,Female,Finance ,Master's,2023-10-26,6.0,927158,,NO
+EMP1341,Priya Joshi,30.0,Female,hr,Bachelor's,10/01/2016,8.0,INR 1374040,4.0,No
+EMP1342,Karan Das,52.0,Female,hr,Master's,"Apr 23, 2026",11.0,1041495,3.0,No
+EMP1343,Neha Verma,36.0,male,Human Resources,Diploma,24/10/2018,4.0,436928,4.0,Yes
+EMP1344,Ananya Kumar,25.0,Male,SALES,Diploma,"Sep 07, 2020",3.0,1084158,5.0,No
+EMP1345,Rohan Verma,30.0,Male,Finance ,PhD,2017-02-13,10.0,945053,2.0,No
+EMP1346,Aarav Kumar,30.0,Male,Human Resources,Master's,17/05/2024,1.0,,5.0,No
+EMP1347,Vikram Mehta,47.0,Female,Operations,Master's,2020-10-24,1.0,1155231,4.0,No
+EMP1348,Aarav Nair,25.0,Male,Engineering,Master's,2024-11-02,4.0,1772771,4.0,No
+EMP1349,Vikram Singh,38.0,F,SALES,Diploma,2015-10-07,6.0,1004229,3.0,No
+EMP1350,Priya Patel,37.0,Female,SALES,Bachelor's,2022-09-12,9.0,1422131,4.0,Yes
+EMP1351,Karan Kumar,36.0,M,Finance,bachelors,"May 31, 2021",9.0,1787939,4.0,
+EMP1352,Priya Kumar,56.0,Male,Finance,Diploma,"Jan 14, 2019",8.0,1796053,3.0,No
+EMP1353,Priya Verma,26.0,F,engineering,Master's,2020-02-01,12.0,731977,5.0,No
+EMP1354,Priya Patel,26.0,Female,engineering,Bachelor's,2022-11-29,6.0,"₹1,205,434",1.0,No
+EMP1355,Priya Gupta,41.0,Female,Engg,Bachelor's,2017-11-25,4.0,658697,2.0,No
+EMP1356,Rahul Kumar,36.0,Male,Engineering,Diploma,2020-04-06,9.0,"₹1,663,808",3.0,No
+EMP1357,Aarav Joshi,39.0,M,,Bachelor's,27/05/2025,9.0,875403,3.0,Yes
+EMP1358,Karan Das,23.0,Male,HR,Diploma,"Oct 09, 2021",9.0,"₹1,337,618",4.0,No
+EMP1359,Rohan Sharma,50.0,Male,Finance,Bachelor's,"May 02, 2026",5.0,1073486,1.0,No
+EMP1360,Vikram Gupta,34.0,Female,Finance,Bachelor's,26/01/2020,10.0,"₹422,908",5.0,NO
+EMP1361,Neha Joshi,25.0,Female,Finance,Diploma,11/09/2024,11.0,721087,1.0,No
+EMP1362,Aarav Das,31.0,Female,Finance ,Master's,2016-08-17,2.0,359422,2.0,No
+EMP1363,Aarav Gupta,52.0,F,Sales,Master's,2016-05-21,4.0,524698,1.0,No
+EMP1364,Meera Singh,29.0,Female,engineering,Master's,2015-01-21,7.0,963521,3.0,No
+EMP1365,Priya Kumar,24.0,male,Finance ,Bachelor's,2018-10-31,0.0,1192606,5.0,No
+EMP1366,Vikram Verma,30.0,Male,hr,Master's,07/10/2023,11.0,1436319,4.0,No
+EMP1367,Rohan Mehta,51.0,F,HR,Bachelor's,2021-09-27,0.0,800415,4.0,Yes
+EMP1368,Karan Nair,32.0,Male,Operations,Diploma,2025-01-26,6.0,1791008,1.0,NO
+EMP1369,Ananya Joshi,56.0,F,Marketing,Diploma,2015-12-03,13.0,1003288,3.0,No
+EMP1370,Sneha Joshi,58.0,Female,SALES,Bachelor's,"Jul 26, 2019",4.0,1783498,3.0,No
+EMP1371,Sneha Joshi,34.0,Male,engineering,Master's,2024-10-16,13.0,378834,3.0,Yes
+EMP1372,Rahul Patel,57.0,Female,Human Resources,Master's,28/06/2017,4.0,898723,2.0,yes
+EMP1373,Rohan Verma,34.0,F,hr,Bachelor's,03/10/2015,0.0,1485788,4.0,No
+EMP1374,Neha Patel,33.0,Female,Operations,bachelors,2017-06-10,8.0,786770,3.0,No
+EMP1375,Rohan Singh,58.0,F,engineering,Bachelor's,2015-01-13,0.0,928843,4.0,yes
+EMP1376,Vikram Verma,31.0,F,Marketing,Bachelor's,"Feb 09, 2026",4.0,435350,3.0,No
+EMP1377,Neha Kumar,30.0,M,Finance ,Master's,2023-04-14,9.0,364716,2.0,No
+EMP1378,Vikram Kumar,28.0,M,Engineering,Master's,"Aug 31, 2017",8.0,1458837,4.0,Yes
+EMP1379,Aarav Singh,23.0,F,SALES,Master's,2026-09-10,13.0,"₹1,295,032",3.0,No
+EMP1380,Rahul Das,44.0,Female,engineering,Master's,2025-11-14,14.0,"₹1,138,427",4.0,No
+EMP1381,Priya Sharma,42.0,Male,Sales,Master's,"Nov 09, 2018",3.0,1042019,4.0,No
+EMP1382,Neha Mehta,44.0,Male,Finance,Master's,27/04/2020,12.0,1414098,3.0,No
+EMP1383,Neha Mehta,50.0,Female,Finance,Bachelor's,"Apr 07, 2021",7.0,1790352,5.0,No
+EMP1384,Rahul Kumar,35.0,F,SALES,Bachelor's,30/06/2016,5.0,679782,3.0,No
+EMP1385,Meera Sharma,47.0,Female,,Bachelor's,"May 03, 2018",10.0,1237766,2.0,Yes
+EMP1386,Neha Gupta,26.0,Female,Operations,Bachelor's,21/11/2018,14.0,905134,4.0,No
+EMP1387,Aarav Joshi,52.0,Male,Finance ,Master's,25/12/2018,2.0,1210075,3.0,No
+EMP1388,Aarav Patel,46.0,Male,Finance,Bachelor's,2024-03-31,3.0,1327600,4.0,No
+EMP1389,Sneha Joshi,52.0,F,engineering,Bachelor's,2022-08-04,1.0,1685119,4.0,No
+EMP1390,Ananya Das,41.0,Male,Human Resources,Bachelor's,"Mar 22, 2026",0.0,1080520,5.0,No
+EMP1391,Karan Joshi,38.0,Male,HR,Diploma,2022-07-01,12.0,573734,3.0,No
+EMP1392,Priya Das,23.0,Male,HR,Diploma,2025-04-05,13.0,1398278,3.0,No
+EMP1393,Meera Patel,46.0,Female,hr,Master's,2020-01-17,7.0,1094027,4.0,No
+EMP1394,Karan Patel,34.0,F,Operations,Diploma,2017-01-16,0.0,473182,2.0,No
+EMP1395,Karan Verma,49.0,Male,Engg,Master's,2022-09-17,13.0,,3.0,Yes
+EMP1396,Neha Kumar,27.0,male,Engineering,Master's,2017-05-21,12.0,1550362,3.0,No
+EMP1397,Rohan Patel,24.0,Female,SALES,Bachelor's,"May 09, 2016",10.0,1373671,2.0,No
+EMP1398,Rahul Nair,56.0,Non-Binary,hr,Master's,2024-06-06,0.0,1696597,3.0,No
+EMP1399,Vikram Das,39.0,Male,Engg,Master's,2017-12-11,3.0,434106,4.0,No
+EMP1400,Karan Mehta,32.0,male,Finance ,Master's,2025-12-08,9.0,711998,4.0,
+EMP1401,Aarav Nair,41.0,M,Sales,Master's,2026-08-08,11.0,INR 514486,2.0,No
+EMP1402,Ananya Das,26.0,F,Sales,Master's,2015-02-15,9.0,960864,2.0,No
+EMP1403,Rahul Sharma,40.0,male,Engineering,Master's,15/05/2023,14.0,1084303,3.0,No
+EMP1404,Sneha Mehta,43.0,Male,Operations,Diploma,2020-08-19,5.0,1085062,4.0,Yes
+EMP1405,Sneha Das,40.0,Female,Finance,Bachelor's,"Oct 25, 2016",8.0,1077468,2.0,N
+EMP1406,Rohan Mehta,37.0,Female,engineering,Master's,2020-07-22,0.0,442508,4.0,No
+EMP1407,Priya Gupta,45.0,Male,hr,Bachelor's,2022-05-20,6.0,,2.0,No
+EMP1408,Ananya Verma,25.0,F,hr,Master's,2016-10-01,9.0,"₹1,068,693",4.0,No
+EMP1409,Meera Joshi,36.0,Male,SALES,Master's,2022-04-17,10.0,1248886,3.0,No
+EMP1410,Aarav Patel,46.0,Female,SALES,Bachelor's,08/07/2022,4.0,1028283,4.0,No
+EMP1411,Neha Mehta,56.0,M,Sales,Master's,"Feb 08, 2022",11.0,1514638,3.0,No
+EMP1412,Vikram Kumar,35.0,Female,Sales,Bachelor's,20/05/2024,14.0,1329359,4.0,No
+EMP1413,Sneha Das,40.0,M,Operations,Master's,2016-01-30,7.0,722598,3.0,No
+EMP1414,Priya Joshi,59.0,F,Marketing,Bachelor's,2024-11-06,13.0,972672,4.0,No
+EMP1415,Ananya Singh,57.0,Female,Human Resources,Master's,2021-05-21,6.0,1051506,,No
+EMP1416,Rahul Sharma,,Female,Human Resources,Bachelor's,"Nov 26, 2015",3.0,1720752,2.0,No
+EMP1417,Vikram Kumar,51.0,Female,Marketing,Master's,2020-09-28,3.0,1774241,4.0,No
+EMP1418,Vikram Kumar,40.0,Female,Finance,Bachelor's,11/02/2017,5.0,1252810,3.0,No
+EMP1419,Ananya Nair,46.0,Male,Human Resources,Diploma,2019-07-04,5.0,,2.0,No
+EMP1420,Sneha Joshi,37.0,M,,Diploma,2019-09-29,8.0,614814,3.0,No
+EMP1421,Karan Mehta,29.0,F,engineering,bachelors,2019-11-23,11.0,1697239,3.0,No
+EMP1422,Karan Patel,39.0,Male,engineering,Master's,2019-06-12,4.0,1325315,,NO
+EMP1423,Rohan Joshi,49.0,Female,hr,Master's,26/09/2017,7.0,453565,4.0,No
+EMP1424,Vikram Gupta,37.0,female,HR,Bachelor's,2020-01-23,4.0,INR 1020051,2.0,No
+EMP1425,Meera Kumar,40.0,Male,Marketing,Bachelor's,11/04/2019,1.0,1241588,3.0,Yes
+EMP1426,Priya Gupta,38.0,Female,engineering,Bachelor's,2017-02-12,14.0,535964,4.0,No
+EMP1427,Sneha Kumar,34.0,male,Engg,Master's,"Dec 09, 2019",5.0,1586855,5.0,No
+EMP1428,Ananya Sharma,28.0,Female,Sales,Diploma,2018-01-03,8.0,1396094,3.0,No
+EMP1429,Meera Kumar,48.0,Male,SALES,Bachelor's,"Aug 12, 2020",12.0,,5.0,No
+EMP1430,Rohan Mehta,31.0,Male,Operations,Diploma,18/05/2019,2.0,"₹1,563,088",3.0,yes
+EMP1431,Priya Joshi,55.0,Female,Human Resources,Master's,"Jan 17, 2017",0.0,1669350,3.0,No
+EMP1432,Neha Patel,57.0,Female,Marketing,Master's,2025-11-17,0.0,1658876,4.0,No
+EMP1433,Vikram Kumar,46.0,Female,hr,Bachelor's,11/05/2021,12.0,1638220,3.0,Yes
+EMP1434,Neha Kumar,27.0,Female,Engineering,Bachelor's,2019-04-03,2.0,1104108,3.0,No
+EMP1435,Sneha Patel,45.0,Male,SALES,Master's,2019-06-04,9.0,1082878,3.0,No
+EMP1436,Sneha Sharma,39.0,Female,Engg,Master's,2025-04-12,4.0,"₹1,472,767",4.0,No
+EMP1437,Sneha Sharma,44.0,Male,Human Resources,Bachelor's,2021-04-21,2.0,1351622,4.0,yes
+EMP1438,Aarav Das,27.0,F,Engg,Master's,"Jul 23, 2026",8.0,1499167,3.0,NO
+EMP1439,Ananya Singh,50.0,Female,Sales,Diploma,2025-01-03,7.0,616152,3.0,No
+EMP1440,Sneha Patel,46.0,Female,Sales,PhD,2024-04-18,2.0,INR 719552,3.0,No
+EMP1441,Aarav Kumar,38.0,F,Operations,Diploma,05/08/2015,8.0,612640,3.0,No
+EMP1442,Priya Joshi,45.0,Male,Finance,Bachelor's,2024-01-30,14.0,711911,3.0,Yes
+EMP1443,Neha Singh,32.0,Female,hr,Bachelor's,21/09/2018,12.0,,4.0,No
+EMP1444,Karan Das,47.0,Male,SALES,Master's,2025-05-02,5.0,635356,3.0,Yes
+EMP1445,Priya Joshi,55.0,F,Finance ,Bachelor's,2026-09-17,12.0,1181659,3.0,No
+EMP1446,Priya Gupta,49.0,Male,Finance ,Bachelor's,2020-03-11,6.0,1256185,2.0,No
+EMP1447,Aarav Singh,24.0,Female,SALES,Bachelor's,"Jun 18, 2017",3.0,1518694,3.0,No
+EMP1448,Rahul Sharma,32.0,F,Engineering,Bachelor's,03/10/2016,3.0,622028,5.0,No
+EMP1449,Rahul Joshi,59.0,Male,Operations,Bachelor's,"Dec 06, 2024",11.0,"₹466,481",3.0,No
+EMP1450,Ananya Nair,35.0,M,hr,Bachelor's,2015-07-15,12.0,INR 418259,3.0,No
+EMP1451,Rohan Sharma,47.0,Female,Engg,Bachelor's,2020-03-08,1.0,399810,3.0,Yes
+EMP1452,Vikram Verma,42.0,male,Engineering,Bachelor's,2023-12-20,4.0,INR 1528502,3.0,No
+EMP1453,Vikram Joshi,51.0,Male,HR,Master's,2026-02-02,7.0,366375,1.0,No
+EMP1454,Rahul Verma,29.0,Male,SALES,Master's,2021-04-23,6.0,588117,3.0,No
+EMP1455,Rohan Patel,41.0,Male,Engg,Master's,09/11/2024,6.0,1292722,3.0,No
+EMP1456,Aarav Joshi,53.0,F,Finance ,Bachelor's,2024-02-26,5.0,1560213,3.0,No
+EMP1457,Ananya Joshi,43.0,Female,engineering,Bachelor's,2020-08-18,2.0,452654,3.0,No
+EMP1458,Rahul Singh,28.0,Male,Marketing,Master's,"Sep 09, 2022",4.0,1169407,3.0,No
+EMP1459,Rohan Singh,30.0,M,Finance,Master's,09/05/2018,12.0,"₹550,798",5.0,No
+EMP1460,Vikram Singh,22.0,M,Finance ,Master's,2017-06-05,0.0,482955,3.0,No
+EMP1461,Rohan Das,50.0,Male,hr,Bachelor's,2016-01-28,6.0,1335926,3.0,No
+EMP1462,Sneha Mehta,29.0,M,Sales,Diploma,2019-08-03,8.0,424489,3.0,No
+EMP1463,Neha Mehta,25.0,Male,Marketing,Bachelor's,2023-09-26,0.0,882669,3.0,Yes
+EMP1464,Priya Joshi,56.0,Male,Marketing,Bachelor's,12/09/2021,12.0,494867,4.0,No
+EMP1465,Meera Nair,24.0,Female,engineering,Master's,2025-09-10,1.0,412999,3.0,No
+EMP1466,Meera Patel,28.0,Male,Finance,Master's,"Feb 21, 2024",2.0,INR 662051,4.0,No
+EMP1467,Ananya Sharma,48.0,Female,Finance,Bachelor's,31/10/2024,2.0,1206899,1.0,Yes
+EMP1468,Karan Sharma,22.0,Female,HR,Bachelor's,24/04/2025,7.0,1043852,3.0,Yes
+EMP1469,Rahul Sharma,48.0,Female,HR,Master's,2021-12-02,6.0,769627,4.0,yes
+EMP1470,Aarav Nair,37.0,Female,Human Resources,Bachelor's,2020-12-21,5.0,1247156,3.0,No
+EMP1471,Priya Singh,59.0,Female,Finance ,Bachelor's,22/04/2025,14.0,1550182,3.0,Yes
+EMP1472,Meera Joshi,28.0,F,Finance ,Bachelor's,2015-12-21,9.0,715213,3.0,No
+EMP1473,Rohan Nair,44.0,Female,Finance ,PhD,2022-03-16,9.0,894284,4.0,No
+EMP1474,Rohan Kumar,32.0,Female,Human Resources,Bachelor's,2019-03-02,10.0,1504258,2.0,No
+EMP1475,Ananya Patel,54.0,Female,Operations,bachelors,2022-04-26,3.0,"₹695,753",4.0,Yes
+EMP1476,Karan Patel,57.0,Female,Engineering,Master's,14/09/2023,8.0,"₹859,220",3.0,No
+EMP1477,Meera Das,58.0,Male,Finance,bachelors,2021-05-26,0.0,1340170,4.0,No
+EMP1478,Sneha Sharma,38.0,Male,engineering,Diploma,2016-09-20,10.0,1762210,3.0,Yes
+EMP1479,Sneha Nair,56.0,Male,hr,Bachelor's,2022-05-03,14.0,"₹421,325",4.0,No
+EMP1480,Sneha Kumar,26.0,F,Finance,Bachelor's,2018-12-09,1.0,726570,3.0,NO
+EMP1481,Rahul Sharma,53.0,Female,HR,Bachelor's,"Nov 22, 2018",14.0,1416105,5.0,No
+EMP1482,Vikram Nair,24.0,F,Marketing,Bachelor's,"Jan 31, 2018",13.0,927834,2.0,No
+EMP1483,Aarav Gupta,56.0,Female,Engg,Master's,2022-05-07,3.0,1668662,3.0,Yes
+EMP1484,Ananya Verma,35.0,male,Sales,Bachelor's,2019-11-16,2.0,1056376,3.0,Yes
+EMP1485,Neha Singh,52.0,Male,Human Resources,Bachelor's,2019-03-12,0.0,972068,2.0,No
+EMP1486,Neha Sharma,12.0,Female,SALES,Bachelor's,29/03/2020,4.0,1661016,3.0,No
+EMP1487,Ananya Kumar,38.0,Female,Engg,Diploma,2018-05-17,6.0,1466521,5.0,No
+EMP1488,Sneha Joshi,45.0,Non-Binary,hr,Bachelor's,10/05/2020,1.0,INR 409980,,No
+EMP1489,Sneha Joshi,44.0,Male,Finance ,Bachelor's,2016-01-28,4.0,1193214,3.0,yes
+EMP1490,Meera Singh,39.0,Female,HR,Bachelor's,05/04/2017,5.0,515301,5.0,No
+EMP1491,Sneha Verma,35.0,Female,HR,Diploma,2023-02-11,10.0,970670,3.0,No
+EMP1492,Rohan Patel,36.0,Female,HR,Master's,23/07/2021,6.0,1452020,3.0,No
+EMP1493,Sneha Gupta,36.0,Female,Finance ,Bachelor's,2026-05-08,0.0,647180,4.0,yes
+EMP1494,Neha Singh,27.0,Female,SALES,Bachelor's,28/11/2019,6.0,"₹1,658,762",4.0,No
+EMP1495,Sneha Das,48.0,Male,Human Resources,Bachelor's,2023-05-23,3.0,1032527,5.0,Yes
+EMP1496,Meera Kumar,36.0,Female,Engg,Bachelor's,2018-09-25,7.0,"₹1,188,099",3.0,No
+EMP1497,Ananya Joshi,57.0,Female,Finance ,Diploma,06/06/2021,12.0,1481913,4.0,No
+EMP1498,Karan Das,29.0,F,hr,Master's,2024-09-21,3.0,1712188,,yes
+EMP1499,Neha Joshi,36.0,Female,Human Resources,Bachelor's,07/12/2024,5.0,1471470,2.0,Yes
+EMP1500,Priya Mehta,24.0,Male,hr,Diploma,19/02/2024,8.0,796300,1.0,No
+EMP1501,Aarav Joshi,34.0,Male,Human Resources,Bachelor's,2019-04-15,4.0,937426,5.0,No
+EMP1502,Sneha Gupta,55.0,Non-Binary,SALES,Master's,2025-01-15,13.0,1683308,4.0,No
+EMP1503,Vikram Joshi,45.0,Female,Sales,Diploma,2021-01-22,11.0,1199333,4.0,No
+EMP1504,Vikram Joshi,53.0,F,hr,Bachelor's,2026-03-20,3.0,760887,3.0,Yes
+EMP1505,Neha Sharma,53.0,Male,Finance ,Master's,2017-10-16,7.0,1393228,3.0,No
+EMP1506,Neha Mehta,51.0,Female,Human Resources,Bachelor's,08/07/2018,12.0,"₹1,481,614",3.0,No
+EMP1507,Ananya Patel,34.0,Female,,Bachelor's,2015-03-04,8.0,"₹1,268,164",,NO
+EMP1508,Meera Mehta,22.0,F,Operations,Bachelor's,2021-12-05,3.0,INR 719355,3.0,No
+EMP1509,Ananya Nair,55.0,Male,Finance,Bachelor's,2024-04-15,2.0,1143354,4.0,No
+EMP1510,Aarav Singh,36.0,Female,HR,Master's,2023-12-17,7.0,,3.0,No
+EMP1511,Vikram Das,35.0,Female,Engineering,Diploma,2021-03-19,13.0,800472,2.0,No
+EMP1512,Sneha Kumar,50.0,Male,Sales,Master's,18/08/2026,4.0,,1.0,No
+EMP1513,Karan Mehta,15.0,Female,Sales,Diploma,05/10/2016,1.0,"₹1,253,649",2.0,No
+EMP1514,Aarav Kumar,39.0,Female,HR,PhD,2015-08-05,9.0,550015,3.0,No
+EMP1515,Karan Patel,28.0,F,Engg,Bachelor's,"Jul 15, 2015",8.0,1522914,5.0,No
+EMP1516,Meera Singh,50.0,male,SALES,Bachelor's,2025-07-31,2.0,INR 1426419,4.0,No
+EMP1517,Rahul Singh,52.0,Male,hr,Bachelor's,"Dec 18, 2023",11.0,1356840,4.0,Yes
+EMP1518,Rahul Das,46.0,Male,Finance ,Master's,18/05/2022,1.0,1331489,3.0,NO
+EMP1519,Sneha Mehta,59.0,M,Sales,Diploma,18/10/2023,0.0,715208,3.0,
+EMP1520,Vikram Das,35.0,Male,HR,Bachelor's,2022-07-18,13.0,577997,2.0,No
+EMP1521,Rahul Patel,29.0,Female,HR,Master's,2019-03-02,7.0,1524993,4.0,No
+EMP1522,Sneha Mehta,48.0,M,SALES,Master's,2017-12-16,10.0,INR 1515161,4.0,NO
+EMP1523,Neha Kumar,23.0,F,SALES,Master's,22/12/2016,2.0,904634,3.0,No
+EMP1524,Priya Nair,38.0,female,engineering,Bachelor's,2019-04-12,6.0,569356,3.0,No
+EMP1525,Priya Verma,58.0,Female,engineering,Bachelor's,01/10/2016,0.0,,3.0,No
+EMP1526,Aarav Patel,35.0,F,Engg,Bachelor's,2026-08-31,0.0,1248201,4.0,No
+EMP1527,Ananya Joshi,46.0,Female,Operations,Bachelor's,15/05/2025,14.0,834600,5.0,No
+EMP1528,Rahul Nair,51.0,Female,Operations,Bachelor's,2025-03-25,11.0,1170015,3.0,No
+EMP1529,Sneha Kumar,50.0,Male,Engg,Master's,2015-03-31,8.0,1542211,3.0,Yes
+EMP1530,Vikram Joshi,41.0,male,Engineering,Bachelor's,2022-12-31,14.0,527132,2.0,NO
+EMP1531,Aarav Sharma,42.0,Female,Engg,Diploma,2018-06-05,11.0,610609,2.0,No
+EMP1532,Ananya Das,43.0,F,Human Resources,Master's,2018-01-07,7.0,996231,3.0,No
+EMP1533,Priya Singh,56.0,male,SALES,Master's,15/12/2015,11.0,1119822,1.0,No
+EMP1534,Aarav Nair,58.0,F,Operations,Bachelor's,2025-09-18,12.0,1039050,4.0,No
+EMP1535,Aarav Gupta,37.0,Female,Finance ,Master's,2026-02-04,2.0,1771953,,No
+EMP1536,Rahul Sharma,38.0,Male,Human Resources,Diploma,20/01/2023,5.0,"₹575,784",2.0,No
+EMP1537,Sneha Kumar,37.0,Non-Binary,hr,Bachelor's,2015-09-03,10.0,364925,4.0,No
+EMP1538,Ananya Joshi,23.0,Female,HR,Bachelor's,"Sep 29, 2015",2.0,1481760,3.0,No
+EMP1539,Aarav Nair,25.0,M,Engg,Master's,"Jul 23, 2020",12.0,549330,3.0,
+EMP1540,Aarav Nair,42.0,Female,HR,Bachelor's,2023-09-23,11.0,1010715,3.0,No
+EMP1541,Rohan Joshi,55.0,Male,Sales,Bachelor's,2024-08-07,3.0,1706789,3.0,No
+EMP1542,Rohan Sharma,51.0,Female,Engineering,Bachelor's,2019-01-05,0.0,1099695,3.0,No
+EMP1543,Meera Patel,27.0,male,Sales,Bachelor's,10/04/2018,4.0,1499430,3.0,Yes
+EMP1544,Priya Sharma,38.0,M,Engineering,Master's,2023-06-15,0.0,1190903,3.0,No
+EMP1545,Rohan Verma,46.0,female,engineering,Bachelor's,28/03/2023,12.0,644849,5.0,No
+EMP1546,Priya Kumar,26.0,Female,HR,Diploma,20/06/2025,0.0,524981,2.0,No
+EMP1547,Aarav Verma,26.0,Male,Engineering,Master's,2019-06-03,9.0,569678,2.0,No
+EMP1548,Ananya Patel,41.0,male,,Master's,31/01/2018,14.0,478501,2.0,No
+EMP1549,Sneha Sharma,37.0,F,Operations,Master's,31/05/2016,10.0,"₹1,514,937",4.0,No
+EMP1550,Meera Nair,58.0,Male,Marketing,Diploma,2022-04-19,10.0,"₹1,583,387",2.0,No
+EMP1551,Karan Patel,30.0,Male,Marketing,Bachelor's,"Jul 25, 2018",13.0,557892,4.0,No
+EMP1552,Neha Das,26.0,Male,Finance,Diploma,03/09/2016,6.0,961561,3.0,Yes
+EMP1553,Rohan Verma,23.0,Male,Operations,Master's,2017-01-19,11.0,1683961,3.0,No
+EMP1554,Aarav Nair,30.0,Female,Human Resources,Master's,2020-01-31,5.0,400818,,N
+EMP1555,Karan Verma,57.0,Female,Engineering,Master's,2016-02-04,1.0,501967,3.0,No
+EMP1556,Karan Joshi,43.0,M,Engineering,Bachelor's,2019-03-07,13.0,704451,3.0,No
+EMP1557,Aarav Mehta,43.0,Female,Human Resources,Bachelor's,"Jul 17, 2020",10.0,1592057,3.0,No
+EMP1558,Karan Patel,43.0,M,HR,Master's,2015-11-16,11.0,,3.0,No
+EMP1559,Meera Nair,55.0,female,HR,Bachelor's,02/12/2015,1.0,796771,3.0,No
+EMP1560,Meera Kumar,50.0,female,Marketing,Master's,2020-09-29,10.0,"₹468,642",2.0,No
+EMP1561,Rahul Singh,59.0,M,Human Resources,Bachelor's,2015-06-23,6.0,1726173,5.0,No
+EMP1562,Rohan Patel,54.0,F,Operations,Bachelor's,"Jan 02, 2026",0.0,1159121,1.0,No
+EMP1563,Aarav Joshi,39.0,Female,Marketing,Bachelor's,"Jun 30, 2019",12.0,545428,4.0,yes
+EMP1564,Priya Patel,28.0,Male,Sales,Bachelor's,2016-05-15,1.0,751468,4.0,No
+EMP1565,Meera Joshi,22.0,Male,Finance,Master's,2024-12-25,11.0,1167276,3.0,No
+EMP1566,Sneha Gupta,54.0,male,Finance ,Bachelor's,2021-06-21,7.0,"₹445,687",2.0,No
+EMP1567,Vikram Kumar,22.0,Female,hr,bachelors,2020-01-31,5.0,640667,2.0,No
+EMP1568,Vikram Nair,45.0,female,Finance,Master's,2023-08-19,14.0,864513,4.0,No
+EMP1569,Priya Nair,25.0,Female,HR,Bachelor's,2020-03-11,13.0,1540130,4.0,No
+EMP1570,Neha Nair,25.0,F,Finance ,Master's,"Sep 15, 2019",1.0,462105,4.0,No
+EMP1571,Aarav Nair,39.0,Female,engineering,Diploma,2019-11-14,6.0,INR 1792285,5.0,No
+EMP1572,Vikram Patel,48.0,Female,Engg,Master's,"May 16, 2023",3.0,INR 389767,4.0,No
+EMP1573,Rohan Gupta,53.0,Female,Marketing,Bachelor's,06/06/2022,1.0,903838,3.0,No
+EMP1574,Priya Verma,54.0,M,Engineering,Diploma,2025-06-25,11.0,1543481,3.0,Yes
+EMP1575,Aarav Singh,49.0,Female,Human Resources,Master's,"Dec 30, 2017",5.0,"₹1,532,618",4.0,No
+EMP1576,Sneha Das,57.0,Female,Human Resources,Bachelor's,2015-02-15,10.0,445494,3.0,NO
+EMP1577,Priya Patel,27.0,Male,Engineering,Bachelor's,"Dec 16, 2018",14.0,"₹1,390,016",2.0,NO
+EMP1578,Karan Nair,37.0,Female,Marketing,Master's,2021-01-05,8.0,1250287,4.0,No
+EMP1579,Sneha Singh,55.0,Male,Engg,Bachelor's,2023-10-07,10.0,INR 1481257,3.0,Yes
+EMP1580,Vikram Kumar,44.0,Female,hr,PhD,"Mar 31, 2016",8.0,1054537,5.0,No
+EMP1581,Rahul Verma,45.0,Female,Engg,Bachelor's,2019-07-21,13.0,1266978,4.0,Yes
+EMP1582,Vikram Patel,34.0,Male,Finance ,Diploma,"Jan 03, 2023",7.0,1650987,2.0,NO
+EMP1583,Sneha Das,39.0,Male,Engg,Master's,"Aug 23, 2017",14.0,INR 1066861,5.0,No
+EMP1584,Ananya Joshi,34.0,M,Finance ,Bachelor's,2019-03-09,2.0,903188,3.0,No
+EMP1585,Aarav Das,58.0,F,Engg,Bachelor's,2023-02-24,2.0,364126,3.0,No
+EMP1586,Meera Nair,,Male,hr,Master's,2023-05-30,1.0,691447,3.0,No
+EMP1587,Aarav Verma,36.0,F,hr,Master's,26/11/2021,4.0,566651,2.0,No
+EMP1588,Rohan Sharma,39.0,Male,HR,Master's,31/01/2018,13.0,679205,3.0,No
+EMP1589,Rahul Joshi,44.0,Non-Binary,Engineering,Bachelor's,2024-04-27,11.0,"₹366,978",2.0,No
+EMP1590,Priya Mehta,51.0,female,hr,Bachelor's,2021-06-01,13.0,1707368,3.0,No
+EMP1591,Karan Mehta,,male,Finance ,Bachelor's,17/04/2015,3.0,1661775,3.0,No
+EMP1592,Ananya Kumar,25.0,Female,hr,Master's,2022-01-21,6.0,425582,4.0,No
+EMP1593,Sneha Das,24.0,male,HR,Bachelor's,21/08/2023,3.0,INR 1631035,4.0,No
+EMP1594,Neha Verma,28.0,Female,Human Resources,Bachelor's,05/02/2026,8.0,955502,3.0,No
+EMP1595,Karan Singh,39.0,Male,Finance ,Master's,"Aug 03, 2015",11.0,788092,3.0,No
+EMP1596,Ananya Verma,28.0,Male,HR,Diploma,2026-09-29,11.0,INR 1097520,3.0,NO
+EMP1597,Vikram Das,27.0,Male,Sales,Bachelor's,2026-08-24,1.0,748471,3.0,yes
+EMP1598,Sneha Mehta,43.0,M,Sales,Bachelor's,2016-04-09,10.0,INR 818163,4.0,NO
+EMP1599,Ananya Verma,22.0,Male,engineering,Master's,2021-06-30,13.0,1189812,4.0,No
+EMP1600,Aarav Singh,25.0,Female,Engg,Master's,"Aug 14, 2016",5.0,"₹1,120,008",3.0,Yes
+EMP1601,Rahul Kumar,50.0,Non-Binary,Engineering,Bachelor's,2020-12-28,14.0,927621,3.0,No
+EMP1602,Neha Nair,42.0,M,SALES,Diploma,02/06/2017,6.0,,2.0,No
+EMP1603,Vikram Das,47.0,Female,Finance,PhD,2026-05-21,3.0,1252950,,N
+EMP1604,Ananya Singh,35.0,M,HR,Bachelor's,2015-10-31,12.0,,2.0,No
+EMP1605,Rahul Kumar,,Female,Human Resources,Bachelor's,2015-11-30,5.0,INR 1563619,5.0,Yes
+EMP1606,Meera Verma,33.0,F,Finance,Master's,04/10/2022,6.0,,4.0,NO
+EMP1607,Rahul Singh,27.0,F,Human Resources,Master's,2021-05-20,3.0,1745450,3.0,No
+EMP1608,Karan Das,41.0,female,Operations,Bachelor's,2015-03-21,14.0,631620,3.0,Yes
+EMP1609,Aarav Das,45.0,Male,Operations,Master's,"Apr 21, 2025",7.0,1729300,5.0,No
+EMP1610,Vikram Das,48.0,Female,Operations,Master's,2022-10-02,8.0,1650407,3.0,Yes
+EMP1611,Priya Kumar,59.0,Female,Finance,Bachelor's,2020-05-31,0.0,1242008,3.0,No
+EMP1612,Aarav Patel,29.0,Male,HR,Master's,2017-01-02,6.0,698737,3.0,No
+EMP1613,Vikram Gupta,22.0,female,SALES,Diploma,2025-11-20,8.0,1074410,4.0,No
+EMP1614,Rohan Das,45.0,Male,Finance,Bachelor's,"Dec 23, 2019",14.0,1605174,4.0,No
+EMP1615,Vikram Joshi,28.0,Female,HR,Bachelor's,2018-10-16,11.0,1799299,4.0,No
+EMP1616,Sneha Sharma,40.0,Male,hr,Bachelor's,2020-10-25,9.0,1017478,4.0,No
+EMP1617,Karan Joshi,43.0,M,SALES,Diploma,2018-04-13,4.0,,4.0,No
+EMP1618,Rohan Kumar,56.0,Female,Operations,bachelors,11/04/2021,11.0,418682,5.0,No
+EMP1619,Priya Nair,51.0,Female,Finance ,Bachelor's,2026-07-19,1.0,"₹1,621,585",2.0,yes
+EMP1620,Meera Kumar,50.0,M,Human Resources,Master's,04/07/2015,-2.0,797392,,Yes
+EMP1621,Ananya Singh,43.0,Male,Operations,Master's,2026-04-20,5.0,,4.0,No
+EMP1622,Meera Sharma,32.0,Female,Sales,Master's,2017-09-24,11.0,1752433,4.0,No
+EMP1623,Neha Gupta,41.0,Male,Engg,Bachelor's,09/06/2020,11.0,1764780,4.0,Yes
+EMP1624,Sneha Patel,50.0,M,Sales,Bachelor's,2022-09-10,6.0,1009774,3.0,No
+EMP1625,Rohan Gupta,55.0,F,Operations,Bachelor's,"Jun 15, 2021",1.0,1481606,4.0,No
+EMP1626,Aarav Verma,22.0,Female,SALES,Master's,2019-08-07,1.0,1518936,4.0,No
+EMP1627,Rahul Das,52.0,M,Finance ,Bachelor's,28/04/2023,9.0,1009297,2.0,No
+EMP1628,Priya Singh,51.0,Female,Human Resources,Diploma,2021-11-16,14.0,1354366,3.0,No
+EMP1629,Rahul Mehta,39.0,Female,Finance ,Bachelor's,28/08/2024,13.0,1044025,3.0,yes
+EMP1630,Meera Sharma,38.0,F,Finance,Bachelor's,2023-04-15,11.0,817726,3.0,No
+EMP1631,Aarav Mehta,59.0,Female,Human Resources,Master's,2022-07-08,9.0,1285004,1.0,yes
+EMP1632,Meera Das,35.0,Male,Operations,Master's,2026-06-05,0.0,1512936,3.0,No
+EMP1633,Rahul Nair,44.0,Male,Finance,Bachelor's,2022-01-25,3.0,1662470,3.0,No
+EMP1634,Rohan Patel,46.0,Male,HR,Bachelor's,2026-07-05,6.0,939306,4.0,Yes
+EMP1635,Priya Singh,36.0,Female,SALES,bachelors,2022-09-12,13.0,1392960,4.0,Yes
+EMP1636,Rohan Kumar,43.0,Male,Marketing,Bachelor's,2026-03-14,8.0,1795819,4.0,No
+EMP1637,Priya Patel,24.0,Female,HR,Bachelor's,05/01/2016,14.0,,3.0,No
+EMP1638,Vikram Sharma,40.0,M,engineering,PhD,01/04/2025,2.0,542803,2.0,No
+EMP1639,Aarav Das,55.0,Male,Finance ,Bachelor's,27/06/2020,11.0,1164883,4.0,No
+EMP1640,Rahul Nair,56.0,F,Marketing,Bachelor's,2019-08-31,10.0,705887,3.0,No
+EMP1641,Aarav Joshi,22.0,male,Finance,Bachelor's,2024-02-07,6.0,1207906,5.0,Yes
+EMP1642,Rohan Joshi,42.0,Male,hr,Bachelor's,2016-03-16,6.0,1410726,4.0,No
+EMP1643,Vikram Sharma,50.0,Female,HR,Bachelor's,02/12/2023,6.0,1149838,3.0,Yes
+EMP1644,Karan Singh,27.0,Male,engineering,Bachelor's,2022-12-16,1.0,1549429,5.0,No
+EMP1645,Ananya Kumar,58.0,Female,Engineering,Bachelor's,2015-08-15,5.0,1587065,2.0,
+EMP1646,Meera Mehta,22.0,Female,Marketing,Bachelor's,29/07/2021,1.0,1252479,3.0,No
+EMP1647,Priya Mehta,22.0,M,Sales,Master's,2017-10-21,5.0,549756,4.0,No
+EMP1648,Neha Mehta,48.0,Female,Human Resources,Bachelor's,"Jul 23, 2024",12.0,367669,3.0,No
+EMP1649,Neha Das,42.0,Female,engineering,Bachelor's,"Aug 27, 2026",9.0,1263817,5.0,NO
+EMP1650,Karan Sharma,37.0,male,SALES,Diploma,2017-05-20,2.0,684154,2.0,No
+EMP1651,Karan Das,47.0,Male,Marketing,Master's,2023-10-05,13.0,557836,3.0,Yes
+EMP1652,Vikram Kumar,37.0,Male,HR,Bachelor's,2019-10-12,1.0,482915,3.0,No
+EMP1653,Neha Nair,49.0,F,SALES,Diploma,19/03/2016,11.0,546681,4.0,No
+EMP1654,Vikram Nair,,M,Sales,Bachelor's,2016-04-17,14.0,925100,3.0,No
+EMP1655,Rahul Patel,57.0,Female,hr,Bachelor's,21/03/2015,13.0,1152491,3.0,Yes
+EMP1656,Meera Verma,31.0,Female,Finance ,Master's,2015-08-28,5.0,1746989,4.0,No
+EMP1657,Karan Verma,38.0,Female,Finance ,Master's,2016-08-12,1.0,1127150,3.0,No
+EMP1658,Sneha Nair,44.0,Male,Operations,Bachelor's,2018-09-22,4.0,"₹1,570,416",4.0,No
+EMP1659,Rohan Verma,28.0,M,SALES,Bachelor's,28/02/2020,1.0,375395,3.0,Yes
+EMP1660,Neha Nair,28.0,Female,Finance,Master's,2021-05-05,2.0,1680922,4.0,No
+EMP1661,Aarav Joshi,36.0,Male,hr,Bachelor's,08/11/2015,2.0,1280777,4.0,No
+EMP1662,Rohan Verma,55.0,Male,Finance ,Diploma,2017-12-12,5.0,1628283,3.0,No
+EMP1663,Rohan Singh,25.0,Male,hr,Bachelor's,2015-02-03,5.0,"₹1,121,469",3.0,No
+EMP1664,Meera Das,35.0,M,engineering,Diploma,"Jan 16, 2020",9.0,"₹574,839",4.0,No
+EMP1665,Karan Nair,35.0,F,hr,Master's,"Sep 06, 2015",2.0,1618458,3.0,No
+EMP1666,Karan Joshi,37.0,Male,,PhD,2018-02-08,2.0,1641378,5.0,NO
+EMP1667,Aarav Gupta,28.0,Male,Sales,Master's,2016-01-11,12.0,1124456,3.0,No
+EMP1668,Ananya Mehta,53.0,Male,Finance ,Master's,24/12/2016,11.0,1207081,2.0,No
+EMP1669,Priya Sharma,40.0,Female,hr,Bachelor's,2020-03-28,12.0,1243155,3.0,Yes
+EMP1670,Neha Verma,23.0,Female,SALES,Bachelor's,2021-10-28,0.0,877169,5.0,Yes
+EMP1671,Karan Patel,31.0,M,Engineering,Bachelor's,"Apr 26, 2020",6.0,1182345,3.0,No
+EMP1672,Neha Verma,38.0,Female,Engg,Diploma,2025-12-18,12.0,INR 1221217,4.0,No
+EMP1673,Karan Verma,58.0,Female,Engg,PhD,2021-06-02,7.0,808253,4.0,N
+EMP1674,Rohan Nair,33.0,F,Finance,Bachelor's,2018-08-24,1.0,516415,,No
+EMP1675,Sneha Sharma,27.0,Female,hr,Bachelor's,04/12/2015,3.0,821466,2.0,No
+EMP1676,Vikram Mehta,43.0,Male,Operations,Bachelor's,09/02/2020,9.0,1538304,4.0,No
+EMP1677,Meera Mehta,53.0,Male,Finance,Master's,2023-08-04,6.0,1666461,3.0,No
+EMP1678,Neha Mehta,41.0,Male,Finance,Bachelor's,2017-03-02,7.0,"₹497,733",4.0,Yes
+EMP1679,Karan Gupta,22.0,Male,,Master's,2024-11-20,0.0,1165122,3.0,No
+EMP1680,Vikram Sharma,27.0,Non-Binary,engineering,bachelors,17/02/2025,3.0,644977,3.0,No
+EMP1681,Aarav Patel,40.0,M,hr,Bachelor's,2019-02-25,5.0,976854,4.0,No
+EMP1682,Meera Verma,39.0,Male,HR,Bachelor's,"Oct 28, 2025",2.0,1469816,3.0,Yes
+EMP1683,Sneha Verma,27.0,Female,Finance ,Bachelor's,2025-09-13,4.0,981186,3.0,yes
+EMP1684,Vikram Mehta,54.0,Female,Finance,Bachelor's,"Apr 27, 2022",9.0,1738431,3.0,No
+EMP1685,Aarav Singh,44.0,Male,Sales,Bachelor's,2020-10-23,8.0,INR 1324645,3.0,No
+EMP1686,Rahul Sharma,44.0,M,Human Resources,Bachelor's,13/05/2025,10.0,559304,3.0,No
+EMP1687,Rahul Joshi,47.0,M,Sales,Diploma,2015-02-28,12.0,INR 705734,4.0,Yes
+EMP1688,Sneha Das,34.0,Female,Engineering,Bachelor's,2021-08-30,2.0,1479098,3.0,NO
+EMP1689,Vikram Singh,28.0,Male,Engineering,Bachelor's,"Aug 24, 2020",4.0,723798,,No
+EMP1690,Ananya Nair,36.0,Male,SALES,Diploma,"Jun 08, 2018",7.0,1019800,4.0,No
+EMP1691,Meera Joshi,48.0,Female,engineering,Master's,2025-02-05,5.0,469107,3.0,No
+EMP1692,Priya Mehta,47.0,Male,Operations,Bachelor's,06/04/2025,3.0,INR 751176,3.0,Yes
+EMP1693,Karan Gupta,54.0,Female,Finance ,Master's,2026-04-23,7.0,"₹1,421,038",5.0,N
+EMP1694,Sneha Joshi,36.0,male,Marketing,Bachelor's,"Aug 28, 2026",10.0,1393423,4.0,Yes
+EMP1695,Sneha Kumar,57.0,M,Finance,Master's,2023-04-18,2.0,770474,3.0,No
+EMP1696,Vikram Patel,48.0,F,Sales,Master's,2022-10-17,2.0,442889,4.0,No
+EMP1697,Neha Verma,26.0,Female,Human Resources,Master's,2016-04-15,3.0,"₹438,952",1.0,NO
+EMP1698,Rahul Das,23.0,Male,Engineering,Bachelor's,2026-01-18,8.0,1067884,4.0,No
+EMP1699,Rahul Sharma,54.0,Female,Engineering,PhD,"Dec 09, 2022",4.0,765331,3.0,No
+EMP1700,Neha Patel,37.0,Female,engineering,Bachelor's,2018-12-17,7.0,1254498,3.0,No
+EMP1701,Meera Kumar,44.0,Female,Human Resources,Bachelor's,2017-07-01,5.0,1051793,3.0,No
+EMP1702,Vikram Singh,59.0,Male,Human Resources,Bachelor's,2026-08-13,2.0,571576,2.0,Yes
+EMP1703,Ananya Nair,37.0,female,engineering,Bachelor's,08/09/2019,14.0,1355771,,No
+EMP1704,Aarav Mehta,35.0,M,Engineering,Bachelor's,2016-11-05,7.0,INR 1093681,,No
+EMP1705,Rohan Gupta,50.0,Male,Finance ,PhD,2018-12-10,11.0,848149,3.0,No
+EMP1706,Neha Sharma,47.0,Male,hr,Diploma,"Jun 27, 2022",-2.0,1215796,3.0,No
+EMP1707,Neha Patel,56.0,Male,hr,Bachelor's,2024-12-09,7.0,1206509,2.0,No
+EMP1708,Priya Verma,36.0,Female,engineering,Bachelor's,16/11/2016,12.0,652788,1.0,No
+EMP1709,Aarav Joshi,24.0,Male,Human Resources,Bachelor's,31/01/2018,3.0,674787,4.0,No
+EMP1710,Rohan Patel,44.0,Male,Finance,Bachelor's,2026-07-18,13.0,1674031,3.0,NO
+EMP1711,Ananya Joshi,50.0,F,engineering,Bachelor's,"Oct 02, 2021",13.0,1390725,3.0,No
+EMP1712,Rahul Mehta,55.0,Male,Finance ,Diploma,25/07/2021,12.0,604084,3.0,No
+EMP1713,Sneha Singh,54.0,Male,engineering,Bachelor's,2026-04-30,10.0,479466,4.0,No
+EMP1714,Priya Mehta,44.0,Male,Engg,Bachelor's,2024-05-31,5.0,1429107,3.0,Yes
+EMP1715,Meera Patel,,Male,Sales,Bachelor's,17/04/2026,0.0,INR 364588,3.0,No
+EMP1716,Rahul Patel,24.0,Male,Human Resources,Diploma,2017-08-23,3.0,493452,3.0,No
+EMP1717,Rahul Verma,53.0,Female,Operations,Master's,"Jul 08, 2017",7.0,1560505,3.0,No
+EMP1718,Neha Mehta,52.0,Male,,Diploma,2022-11-12,0.0,1010457,3.0,NO
+EMP1719,Meera Mehta,39.0,Male,SALES,Master's,2019-02-17,2.0,1744994,4.0,No
+EMP1720,Vikram Verma,28.0,Female,Human Resources,Bachelor's,2018-04-27,0.0,669753,,No
+EMP1721,Meera Kumar,22.0,Female,Operations,Bachelor's,2017-05-21,8.0,1457056,4.0,No
+EMP1722,Meera Singh,35.0,M,Marketing,Master's,2023-11-29,1.0,1143476,3.0,No
+EMP1723,Neha Verma,53.0,Female,Finance ,Bachelor's,"May 13, 2017",8.0,1338537,2.0,No
+EMP1724,Ananya Singh,27.0,Male,Engg,Master's,28/10/2025,12.0,1124597,3.0,No
+EMP1725,Vikram Sharma,31.0,male,Engg,Bachelor's,06/07/2023,3.0,405486,5.0,No
+EMP1726,Priya Joshi,28.0,Female,Engineering,Bachelor's,14/05/2023,1.0,1453738,3.0,No
+EMP1727,Rohan Das,47.0,M,Sales,Master's,08/12/2025,3.0,1084647,4.0,NO
+EMP1728,Rohan Joshi,55.0,F,hr,Master's,2022-05-06,11.0,,,No
+EMP1729,Meera Verma,51.0,Male,HR,Master's,"Sep 05, 2016",10.0,928366,3.0,Yes
+EMP1730,Meera Sharma,57.0,Female,Finance ,Bachelor's,2020-02-16,10.0,1195166,1.0,No
+EMP1731,Ananya Joshi,42.0,Male,HR,Master's,"Aug 21, 2023",9.0,1637256,3.0,No
+EMP1732,Rohan Joshi,38.0,Female,HR,Bachelor's,27/03/2024,5.0,524898,5.0,No
+EMP1733,Aarav Mehta,54.0,Female,Human Resources,Bachelor's,2023-09-27,14.0,1748705,5.0,No
+EMP1734,Rahul Singh,31.0,Female,SALES,Bachelor's,2016-07-21,10.0,656172,,N
+EMP1735,Neha Gupta,,Male,SALES,Bachelor's,2026-04-26,6.0,862871,3.0,NO
+EMP1736,Ananya Nair,37.0,Female,hr,Bachelor's,2015-09-02,2.0,,5.0,No
+EMP1737,Vikram Das,53.0,Female,Human Resources,Bachelor's,2015-01-21,2.0,992607,4.0,No
+EMP1738,Rahul Patel,36.0,Female,HR,Bachelor's,2016-01-29,11.0,906831,2.0,No
+EMP1739,Karan Das,48.0,Female,Operations,Bachelor's,2025-06-11,9.0,998567,3.0,No
+EMP1740,Neha Singh,49.0,Female,Marketing,Bachelor's,"Aug 17, 2020",11.0,379362,3.0,No
+EMP1741,Karan Verma,38.0,M,Finance,Bachelor's,16/08/2024,7.0,"₹770,531",3.0,No
+EMP1742,Sneha Verma,23.0,Male,SALES,Bachelor's,"Jul 03, 2021",4.0,,3.0,No
+EMP1743,Karan Verma,57.0,male,Finance ,Master's,25/03/2020,3.0,753273,3.0,No
+EMP1744,Aarav Mehta,28.0,Male,Operations,Bachelor's,2015-10-17,6.0,1641297,3.0,No
+EMP1745,Aarav Joshi,34.0,female,Finance ,Bachelor's,2022-01-02,6.0,1179347,3.0,No
+EMP1746,Priya Joshi,36.0,Female,Engineering,Bachelor's,27/12/2015,12.0,1288565,3.0,No
+EMP1747,Rohan Kumar,46.0,female,engineering,Master's,"Jun 11, 2019",8.0,1039517,4.0,yes
+EMP1748,Rohan Nair,44.0,Male,Finance,Diploma,2026-03-18,8.0,723519,4.0,No
+EMP1749,Neha Mehta,43.0,F,SALES,Master's,"Sep 19, 2021",4.0,1540970,3.0,No
+EMP1750,Priya Singh,47.0,Female,Engg,Master's,"Jul 08, 2020",12.0,,5.0,Yes
+EMP1751,Ananya Gupta,54.0,Female,SALES,Bachelor's,02/08/2020,11.0,1170449,5.0,No
+EMP1752,Sneha Gupta,32.0,Female,Operations,Master's,"Aug 06, 2020",12.0,"₹1,193,224",3.0,Yes
+EMP1753,Priya Gupta,31.0,Male,Engineering,Master's,2022-09-01,7.0,1295246,1.0,Yes
+EMP1754,Aarav Kumar,46.0,Female,Finance ,Bachelor's,"Feb 18, 2023",9.0,"₹1,626,784",4.0,No
+EMP1755,Aarav Das,58.0,Female,HR,Bachelor's,11/04/2017,0.0,INR 1387904,4.0,No
+EMP1756,Ananya Sharma,59.0,Male,Engg,Bachelor's,2019-11-29,8.0,1789918,5.0,No
+EMP1757,Ananya Das,45.0,Male,Human Resources,Diploma,"Feb 09, 2025",7.0,446950,4.0,Yes
+EMP1758,Meera Verma,54.0,F,Sales,Master's,2019-11-27,5.0,INR 524942,4.0,No
+EMP1759,Priya Gupta,38.0,F,HR,Master's,2022-10-12,12.0,1463405,3.0,No
+EMP1760,Rohan Gupta,45.0,Non-Binary,Sales,Bachelor's,2020-11-24,2.0,1119890,1.0,N
+EMP1761,Karan Sharma,58.0,Female,Finance,Bachelor's,2016-08-03,2.0,1241712,3.0,No
+EMP1762,Ananya Patel,23.0,Male,Marketing,Bachelor's,2022-10-24,7.0,846195,3.0,No
+EMP1763,Neha Nair,53.0,Male,engineering,Bachelor's,14/02/2021,4.0,1701441,4.0,No
+EMP1764,Neha Verma,45.0,Male,Marketing,PhD,2026-06-08,9.0,1042505,3.0,Yes
+EMP1765,Priya Gupta,30.0,Male,Engg,Master's,2020-11-25,10.0,622743,4.0,N
+EMP1766,Aarav Patel,25.0,M,hr,Bachelor's,2018-09-06,13.0,INR 684738,3.0,No
+EMP1767,Rahul Nair,38.0,Male,Engg,PhD,2015-12-12,6.0,825958,3.0,No
+EMP1768,Karan Gupta,38.0,M,Marketing,Bachelor's,01/03/2020,4.0,1082790,2.0,No
+EMP1769,Priya Gupta,51.0,F,SALES,bachelors,08/07/2016,7.0,602856,3.0,Yes
+EMP1770,Ananya Patel,32.0,M,Operations,Bachelor's,"Apr 28, 2025",9.0,634293,4.0,No
+EMP1771,Aarav Joshi,42.0,F,Finance ,Bachelor's,19/07/2015,9.0,1071927,4.0,No
+EMP1772,Vikram Singh,42.0,Female,SALES,Bachelor's,2023-01-19,3.0,1539856,5.0,No
+EMP1773,Sneha Kumar,39.0,Male,SALES,Bachelor's,"Jul 22, 2024",1.0,547170,3.0,Yes
+EMP1774,Rohan Mehta,50.0,M,Operations,Bachelor's,03/11/2015,2.0,1769754,3.0,No
+EMP1775,Vikram Patel,45.0,Male,Operations,Master's,2023-06-03,7.0,1579140,3.0,No
+EMP1776,Aarav Das,31.0,Male,Finance,Diploma,15/07/2019,14.0,1419527,3.0,No
+EMP1777,Ananya Verma,38.0,Female,,Master's,"May 16, 2022",10.0,"₹529,992",4.0,No
+EMP1778,Rohan Sharma,39.0,Male,hr,Bachelor's,31/10/2019,12.0,921054,4.0,Yes
+EMP1779,Rahul Joshi,41.0,Male,hr,Master's,2015-10-03,6.0,1557999,,No
+EMP1780,Priya Joshi,58.0,M,SALES,Bachelor's,15/03/2024,12.0,827432,3.0,No
+EMP1781,Rahul Sharma,39.0,Non-Binary,Sales,Bachelor's,2018-11-02,1.0,961410,4.0,No
+EMP1782,Vikram Joshi,38.0,Female,Finance,Master's,2019-11-11,5.0,1145740,2.0,No
+EMP1783,Priya Gupta,30.0,Female,SALES,Master's,2024-04-04,8.0,1195684,4.0,No
+EMP1784,Karan Patel,35.0,Male,engineering,Bachelor's,2026-02-02,14.0,818361,3.0,No
+EMP1785,Vikram Joshi,50.0,Female,Finance ,Bachelor's,2024-06-22,3.0,1362535,3.0,N
+EMP1786,Neha Patel,52.0,Female,Operations,bachelors,2020-02-24,8.0,1481787,3.0,No
+EMP1787,Sneha Mehta,25.0,Female,HR,Bachelor's,02/07/2025,1.0,797095,5.0,No
+EMP1788,Karan Sharma,39.0,Non-Binary,Human Resources,Bachelor's,18/09/2026,1.0,1525110,1.0,No
+EMP1789,Sneha Gupta,41.0,Male,Operations,Master's,"Jan 19, 2020",8.0,883008,3.0,No
+EMP1790,Rahul Kumar,30.0,F,engineering,Bachelor's,2024-03-31,11.0,738348,4.0,No
+EMP1791,Rahul Kumar,34.0,F,Sales,Bachelor's,2015-03-13,6.0,954281,3.0,No
+EMP1792,Ananya Singh,36.0,Male,Engg,Bachelor's,"Aug 04, 2019",6.0,1335979,3.0,No
+EMP1793,Vikram Verma,48.0,male,Engg,Master's,2018-07-19,0.0,,3.0,No
+EMP1794,Meera Joshi,36.0,female,Marketing,Master's,09/11/2017,12.0,1185358,3.0,No
+EMP1795,Aarav Joshi,49.0,Male,engineering,Master's,10/03/2022,10.0,554580,5.0,No
+EMP1796,Vikram Verma,58.0,Female,Marketing,bachelors,2023-05-01,5.0,924673,4.0,Yes
+EMP1797,Priya Kumar,40.0,female,SALES,Master's,"Mar 25, 2017",12.0,1429229,3.0,No
+EMP1798,Rahul Sharma,47.0,Female,Human Resources,Bachelor's,03/01/2021,6.0,1490441,5.0,No
+EMP1799,Ananya Mehta,47.0,Male,Engineering,Bachelor's,2024-08-01,10.0,1000101,3.0,No
+EMP1800,Meera Kumar,46.0,Female,Operations,Master's,2015-11-06,13.0,1544447,2.0,No
+EMP1801,Rohan Joshi,47.0,Male,Engineering,Master's,2020-08-23,5.0,598535,3.0,
+EMP1802,Rahul Sharma,47.0,Female,Sales,Master's,2026-07-29,5.0,487116,3.0,No
+EMP1803,Rahul Kumar,49.0,Male,SALES,Master's,2020-02-21,1.0,500943,3.0,No
+EMP1804,Ananya Gupta,39.0,Female,hr,Bachelor's,2022-09-03,5.0,570375,5.0,Yes
+EMP1805,Aarav Das,53.0,Female,Operations,Bachelor's,2021-10-22,3.0,855935,4.0,No
+EMP1806,Meera Verma,24.0,Female,Marketing,Bachelor's,"Apr 03, 2025",8.0,"₹1,117,522",3.0,No
+EMP1807,Aarav Verma,23.0,Female,hr,Bachelor's,2017-03-05,14.0,1355344,3.0,No
+EMP1808,Aarav Sharma,54.0,Female,HR,Bachelor's,2025-12-28,11.0,695252,4.0,No
+EMP1809,Rahul Sharma,40.0,Female,Human Resources,Master's,2024-04-30,0.0,1633596,5.0,No
+EMP1810,Sneha Das,38.0,Male,Human Resources,Master's,2021-09-22,12.0,399892,,No
+EMP1811,Ananya Nair,54.0,Female,,Bachelor's,2020-01-26,7.0,"₹531,593",,No
+EMP1812,Priya Kumar,33.0,Male,Finance,Bachelor's,2017-09-01,4.0,1227933,4.0,Yes
+EMP1813,Karan Das,24.0,F,Operations,Bachelor's,2017-11-13,0.0,1089280,3.0,No
+EMP1814,Neha Verma,47.0,Male,Marketing,Bachelor's,08/08/2026,3.0,695535,3.0,No
+EMP1815,Priya Das,56.0,M,Sales,Master's,"May 17, 2025",0.0,630064,2.0,No
+EMP1816,Karan Sharma,29.0,Female,Engineering,Master's,2023-04-10,5.0,1654792,2.0,No
+EMP1817,Meera Patel,57.0,male,Sales,Master's,2026-01-12,1.0,1370961,,Yes
+EMP1818,Ananya Mehta,28.0,Male,hr,Master's,09/04/2016,14.0,1557935,3.0,No
+EMP1819,Ananya Mehta,57.0,Female,hr,Master's,15/10/2015,4.0,1133059,1.0,Yes
+EMP1820,Karan Mehta,37.0,Female,engineering,Bachelor's,2023-10-01,6.0,475702,,Yes
+EMP1821,Priya Joshi,45.0,Female,HR,Bachelor's,"May 25, 2017",1.0,,1.0,No
+EMP1822,Meera Verma,22.0,M,Operations,Bachelor's,2020-06-15,5.0,1545087,3.0,No
+EMP1823,Sneha Nair,46.0,Female,Human Resources,bachelors,2023-01-04,5.0,1265108,3.0,No
+EMP1824,Sneha Gupta,31.0,male,Finance ,Bachelor's,25/01/2018,4.0,INR 1099980,5.0,No
+EMP1825,Ananya Das,37.0,Female,Marketing,Bachelor's,"Mar 22, 2016",4.0,1178667,3.0,No
+EMP1826,Ananya Das,37.0,Female,Sales,Diploma,03/10/2022,13.0,1033019,2.0,No
+EMP1827,Rohan Mehta,29.0,Female,Marketing,Diploma,2024-10-08,2.0,637120,,Yes
+EMP1828,Neha Verma,50.0,Male,hr,Master's,2022-12-06,14.0,1633887,4.0,No
+EMP1829,Ananya Nair,49.0,Male,Finance,Bachelor's,2016-12-22,9.0,1219075,5.0,No
+EMP1830,Rahul Patel,27.0,Male,Engg,Bachelor's,2020-12-03,14.0,1073225,3.0,No
+EMP1831,Neha Patel,37.0,Male,Engineering,Bachelor's,26/01/2022,9.0,1768351,3.0,No
+EMP1832,Karan Gupta,41.0,M,HR,Bachelor's,13/09/2018,10.0,INR 1073666,5.0,No
+EMP1833,Meera Nair,37.0,Female,Finance,Bachelor's,24/11/2025,11.0,944670,3.0,N
+EMP1834,Vikram Nair,,Male,HR,Bachelor's,"Apr 07, 2024",1.0,1153083,4.0,No
+EMP1835,Rohan Verma,35.0,F,engineering,Diploma,2019-09-22,6.0,"₹530,116",3.0,No
+EMP1836,Ananya Verma,47.0,Male,Finance ,Bachelor's,"Nov 24, 2016",0.0,364633,1.0,No
+EMP1837,Rohan Kumar,47.0,Female,hr,Master's,06/05/2024,5.0,429164,3.0,No
+EMP1838,Vikram Joshi,35.0,Female,Engg,Master's,2016-05-09,5.0,1137001,3.0,No
+EMP1839,Rahul Patel,28.0,M,Operations,Bachelor's,05/08/2017,2.0,803116,4.0,No
+EMP1840,Neha Patel,54.0,Male,Finance,Master's,2015-01-23,1.0,1203941,5.0,yes
+EMP1841,Rohan Kumar,47.0,Female,HR,Bachelor's,02/02/2018,11.0,473425,3.0,No
+EMP1842,Aarav Nair,41.0,M,Human Resources,Bachelor's,2016-07-11,1.0,"₹1,124,508",4.0,No
+EMP1843,Aarav Singh,24.0,F,engineering,Master's,2019-06-05,13.0,"₹1,788,242",2.0,No
+EMP1844,Neha Joshi,25.0,Female,Human Resources,Bachelor's,19/03/2025,12.0,645182,3.0,No
+EMP1845,Sneha Singh,47.0,F,Engg,bachelors,15/07/2019,8.0,1578736,2.0,No
+EMP1846,Sneha Gupta,32.0,Male,Operations,Bachelor's,2026-06-05,10.0,1602825,5.0,No
+EMP1847,Meera Verma,23.0,Female,Operations,Master's,2017-03-17,4.0,555538,4.0,No
+EMP1848,Aarav Patel,35.0,Female,Finance,Bachelor's,2024-01-26,6.0,815432,4.0,No
+EMP1849,Rahul Gupta,51.0,Female,Marketing,Bachelor's,2016-03-29,11.0,1072153,4.0,Yes
+EMP1850,Neha Singh,33.0,Male,engineering,Bachelor's,"Feb 23, 2023",4.0,1698858,4.0,No
+EMP1851,Priya Gupta,47.0,Female,Operations,Master's,"May 13, 2021",6.0,1330814,5.0,No
+EMP1852,Priya Verma,54.0,male,Operations,PhD,2018-12-18,12.0,551466,4.0,No
+EMP1853,Sneha Kumar,34.0,Female,Finance,PhD,05/01/2022,3.0,1374389,5.0,No
+EMP1854,Karan Das,35.0,Male,hr,Bachelor's,2021-11-16,7.0,822243,3.0,No
+EMP1855,Rohan Patel,45.0,F,SALES,Master's,11/11/2022,12.0,1585799,2.0,Yes
+EMP1856,Neha Kumar,55.0,Male,engineering,Master's,2015-12-29,10.0,1247172,3.0,No
+EMP1857,Rohan Verma,47.0,Female,Human Resources,Master's,2024-06-16,13.0,661416,2.0,No
+EMP1858,Meera Singh,42.0,F,Engg,Bachelor's,30/08/2022,9.0,487980,3.0,No
+EMP1859,Aarav Patel,49.0,Female,,Master's,2024-06-15,12.0,754060,3.0,Yes
+EMP1860,Neha Joshi,57.0,Female,Operations,PhD,30/11/2023,10.0,1187887,4.0,No
+EMP1861,Sneha Nair,23.0,M,Finance ,Bachelor's,02/05/2018,9.0,1370669,1.0,No
+EMP1862,Neha Verma,30.0,Non-Binary,hr,PhD,2019-01-25,6.0,1079887,3.0,No
+EMP1863,Karan Singh,,Male,Operations,Master's,2020-10-04,9.0,1737828,3.0,No
+EMP1864,Vikram Kumar,36.0,Female,SALES,Bachelor's,"Dec 11, 2021",14.0,786282,5.0,No
+EMP1865,Rahul Kumar,34.0,Female,,Bachelor's,30/01/2020,4.0,INR 576301,3.0,NO
+EMP1866,Meera Nair,44.0,Female,Engineering,Bachelor's,2018-04-22,10.0,1307508,3.0,No
+EMP1867,Rahul Gupta,,Male,hr,Master's,2018-12-19,5.0,1174765,4.0,No
+EMP1868,Priya Nair,23.0,Female,Engg,PhD,16/02/2019,4.0,1257651,4.0,Yes
+EMP1869,Ananya Sharma,41.0,Female,HR,Bachelor's,2017-09-30,6.0,1743749,3.0,No
+EMP1870,Rahul Mehta,41.0,Male,engineering,PhD,2017-07-14,11.0,1700417,3.0,No
+EMP1871,Priya Patel,24.0,F,Finance,Diploma,2015-03-25,1.0,1261952,3.0,No
+EMP1872,Vikram Singh,33.0,Male,Engg,Bachelor's,"Mar 31, 2025",4.0,761249,5.0,No
+EMP1873,Aarav Joshi,23.0,M,engineering,Diploma,02/10/2025,14.0,1340391,2.0,Yes
+EMP1874,Meera Gupta,57.0,Male,Finance ,bachelors,"Mar 23, 2019",9.0,405063,3.0,Yes
+EMP1875,Karan Das,35.0,Male,Marketing,Master's,12/09/2017,14.0,893628,1.0,No
+EMP1876,Rohan Kumar,37.0,F,Finance,Master's,"Aug 02, 2026",2.0,"₹937,069",3.0,No
+EMP1877,Neha Das,40.0,M,Sales,bachelors,2017-06-27,8.0,1409214,4.0,No
+EMP1878,Rahul Sharma,55.0,M,Human Resources,Master's,18/12/2022,12.0,567986,3.0,No
+EMP1879,Vikram Gupta,27.0,Male,Engineering,Bachelor's,2022-06-30,5.0,1705044,2.0,No
+EMP1880,Meera Sharma,34.0,Female,,PhD,30/01/2022,12.0,1749076,,Yes
+EMP1881,Rahul Kumar,57.0,Female,Operations,Master's,2018-02-17,9.0,571668,1.0,Yes
+EMP1882,Sneha Mehta,43.0,M,Marketing,Master's,2018-08-24,2.0,644786,2.0,No
+EMP1883,Vikram Singh,39.0,Male,Marketing,Bachelor's,"Mar 02, 2024",6.0,865518,4.0,NO
+EMP1884,Vikram Sharma,33.0,F,Engg,Master's,"Apr 03, 2019",3.0,899666,4.0,No
+EMP1885,Aarav Joshi,51.0,M,Engineering,Bachelor's,2021-05-31,13.0,1734406,5.0,No
+EMP1886,Meera Kumar,28.0,male,HR,Diploma,12/12/2019,2.0,655019,4.0,No
+EMP1887,Sneha Verma,53.0,Male,engineering,Bachelor's,2020-10-01,7.0,1516747,4.0,NO
+EMP1888,Priya Mehta,40.0,Female,engineering,Bachelor's,2017-03-16,12.0,1760781,2.0,No
+EMP1889,Vikram Gupta,27.0,M,Engg,Bachelor's,10/05/2026,3.0,938665,4.0,N
+EMP1890,Neha Sharma,41.0,Female,SALES,Bachelor's,2022-08-07,10.0,1134627,4.0,Yes
+EMP1891,Karan Patel,48.0,Male,SALES,Master's,"Mar 13, 2015",0.0,928979,,Yes
+EMP1892,Ananya Singh,58.0,Non-Binary,Operations,Diploma,2015-01-28,5.0,1388240,3.0,No
+EMP1893,Vikram Singh,28.0,Male,Sales,PhD,13/04/2016,9.0,INR 661207,3.0,No
+EMP1894,Aarav Sharma,26.0,Female,Human Resources,Bachelor's,27/11/2025,10.0,"₹966,070",4.0,No
+EMP1895,Rohan Das,32.0,M,Finance,Bachelor's,2017-02-02,10.0,428343,4.0,No
+EMP1896,Sneha Singh,36.0,Male,HR,PhD,2018-11-25,0.0,695215,5.0,No
+EMP1897,Priya Joshi,24.0,Female,Operations,Diploma,26/02/2021,4.0,"₹1,272,996",3.0,Yes
+EMP1898,Priya Mehta,26.0,Male,Engineering,Bachelor's,29/06/2025,6.0,995687,3.0,No
+EMP1899,Priya Mehta,44.0,F,SALES,Bachelor's,2026-02-12,14.0,905645,3.0,No
+EMP1900,Karan Joshi,58.0,F,Sales,Bachelor's,2026-02-22,5.0,791913,4.0,No
+EMP1901,Priya Nair,30.0,F,Sales,Diploma,2019-08-03,13.0,944571,3.0,No
+EMP1902,Ananya Gupta,36.0,Male,Engg,Master's,2016-07-13,1.0,INR 409567,2.0,No
+EMP1903,Karan Gupta,24.0,Female,HR,Bachelor's,2025-06-28,10.0,,5.0,No
+EMP1904,Priya Das,50.0,M,Finance ,Bachelor's,2020-04-02,3.0,"₹587,778",1.0,No
+EMP1905,Karan Joshi,15.0,F,Finance,Diploma,20/03/2015,10.0,1540334,4.0,No
+EMP1906,Priya Singh,38.0,Female,Human Resources,Bachelor's,26/12/2024,14.0,,3.0,No
+EMP1907,Aarav Nair,47.0,Female,hr,Bachelor's,"Oct 28, 2017",1.0,INR 976020,4.0,No
+EMP1908,Meera Kumar,42.0,male,Engg,Master's,03/09/2020,10.0,1066079,3.0,Yes
+EMP1909,Vikram Kumar,29.0,Female,Finance,Bachelor's,"Jan 24, 2019",0.0,1362968,5.0,Yes
+EMP1910,Priya Sharma,42.0,Male,hr,Bachelor's,2021-02-23,14.0,1340534,5.0,No
+EMP1911,Karan Nair,32.0,Female,hr,PhD,31/03/2019,2.0,1304227,1.0,No
+EMP1912,Neha Das,59.0,M,HR,Diploma,"Jan 04, 2020",2.0,1166309,2.0,No
+EMP1913,Priya Verma,29.0,Female,HR,PhD,09/04/2025,14.0,599465,3.0,No
+EMP1914,Aarav Das,45.0,Female,Operations,Diploma,2020-07-24,11.0,574589,4.0,No
+EMP1915,Meera Joshi,56.0,Female,Engineering,Master's,23/07/2025,6.0,888314,4.0,No
+EMP1916,Aarav Joshi,35.0,Male,,PhD,"Dec 22, 2020",0.0,1681142,3.0,No
+EMP1917,Rahul Gupta,35.0,Female,Finance,Bachelor's,25/09/2020,8.0,645625,4.0,No
+EMP1918,Aarav Sharma,31.0,M,Engg,Master's,2025-09-08,10.0,983672,3.0,No
+EMP1919,Rohan Singh,33.0,male,Operations,bachelors,21/04/2023,5.0,1651347,4.0,Yes
+EMP1920,Vikram Mehta,59.0,Male,engineering,Bachelor's,"Mar 29, 2019",3.0,408031,5.0,No
+EMP1921,Neha Verma,55.0,Male,Engg,Bachelor's,2016-01-03,2.0,704398,3.0,N
+EMP1922,Priya Kumar,31.0,Male,Engineering,Bachelor's,06/03/2015,14.0,942520,3.0,No
+EMP1923,Rahul Sharma,38.0,Female,Human Resources,Bachelor's,2024-01-13,2.0,692368,2.0,Yes
+EMP1924,Rahul Mehta,38.0,Male,Marketing,Bachelor's,28/07/2020,1.0,766673,3.0,No
+EMP1925,Rahul Singh,24.0,M,Marketing,PhD,03/11/2022,1.0,,3.0,No
+EMP1926,Rahul Gupta,52.0,F,Sales,bachelors,2020-02-20,13.0,1110791,2.0,No
+EMP1927,Priya Kumar,22.0,Male,Marketing,Bachelor's,2021-02-06,11.0,1369526,3.0,No
+EMP1928,Sneha Kumar,33.0,Female,Marketing,Bachelor's,19/08/2016,12.0,437695,3.0,NO
+EMP1929,Rohan Kumar,25.0,Female,engineering,Bachelor's,2024-11-15,9.0,1528642,3.0,No
+EMP1930,Priya Verma,34.0,F,SALES,Diploma,2022-04-28,4.0,1537558,3.0,No
+EMP1931,Rahul Nair,55.0,Female,Human Resources,Bachelor's,25/08/2025,8.0,1663413,1.0,No
+EMP1932,Rohan Sharma,42.0,Female,HR,Bachelor's,2024-08-07,1.0,903098,4.0,No
+EMP1933,Meera Kumar,43.0,Female,hr,Bachelor's,2020-01-09,1.0,894380,4.0,No
+EMP1934,Karan Mehta,25.0,M,SALES,Bachelor's,"Oct 27, 2018",11.0,1602876,3.0,No
+EMP1935,Vikram Sharma,39.0,Female,Engg,Bachelor's,2019-05-06,5.0,640699,2.0,
+EMP1936,Neha Nair,26.0,Male,Engg,Diploma,2015-04-22,12.0,946222,4.0,No
+EMP1937,Vikram Patel,40.0,F,Marketing,Master's,28/03/2016,14.0,"₹1,213,689",5.0,No
+EMP1938,Rahul Sharma,23.0,M,HR,Master's,04/09/2022,9.0,845707,3.0,No
+EMP1939,Aarav Sharma,33.0,Female,Engineering,Bachelor's,"Mar 16, 2022",1.0,505223,3.0,No
+EMP1940,Rohan Kumar,38.0,Male,Finance,Master's,"Dec 26, 2020",11.0,1754668,3.0,Yes
+EMP1941,Neha Patel,31.0,Female,SALES,Master's,27/06/2020,3.0,913339,3.0,No
+EMP1942,Meera Das,55.0,Male,SALES,Bachelor's,2018-12-30,5.0,841513,3.0,No
+EMP1943,Priya Mehta,27.0,F,Finance ,Master's,2020-04-26,4.0,430738,3.0,No
+EMP1944,Rohan Singh,29.0,Female,Human Resources,Bachelor's,2024-07-25,0.0,685740,4.0,yes
+EMP1945,Neha Joshi,32.0,Male,Sales,PhD,2020-02-01,14.0,480613,3.0,Yes
+EMP1946,Priya Kumar,33.0,Female,Human Resources,Bachelor's,03/03/2015,5.0,423601,3.0,No
+EMP1947,Vikram Das,30.0,Female,Finance,bachelors,03/02/2019,0.0,1428449,3.0,Yes
+EMP1948,Rahul Singh,23.0,Female,Engg,Bachelor's,2018-03-26,2.0,1470044,3.0,No
+EMP1949,Priya Singh,29.0,M,Engg,Master's,20/08/2022,9.0,1162902,1.0,No
+EMP1950,Sneha Nair,32.0,Male,Engg,Master's,2020-02-19,4.0,1406904,2.0,No
+EMP1951,Ananya Verma,57.0,Male,Finance ,Master's,2021-01-17,13.0,487405,4.0,No
+EMP1952,Vikram Nair,31.0,Male,Engg,Bachelor's,16/04/2015,9.0,1125807,2.0,Yes
+EMP1953,Karan Singh,42.0,F,Finance,Bachelor's,2018-02-28,12.0,471173,4.0,No
+EMP1954,Rahul Gupta,41.0,Male,Operations,Master's,2024-05-21,4.0,396638,5.0,No
+EMP1955,Rohan Gupta,29.0,Female,HR,Bachelor's,2026-03-11,12.0,1147700,3.0,No
+EMP1956,Vikram Kumar,57.0,Male,Sales,Bachelor's,2019-09-05,9.0,1600251,3.0,yes
+EMP1957,Rohan Verma,50.0,Female,Finance,Master's,24/09/2022,5.0,,3.0,No
+EMP1958,Sneha Singh,33.0,Female,Marketing,Master's,"Sep 30, 2025",14.0,760261,4.0,No
+EMP1959,Sneha Patel,35.0,F,Operations,Bachelor's,2020-03-23,11.0,357887,5.0,No
+EMP1960,Meera Das,42.0,Male,Sales,Bachelor's,2020-08-11,9.0,"₹1,103,266",4.0,Yes
+EMP1961,Sneha Verma,43.0,male,Finance,Bachelor's,28/06/2018,7.0,1372658,2.0,Yes
+EMP1962,Priya Sharma,42.0,M,Operations,Master's,"Aug 03, 2017",4.0,"₹1,423,494",4.0,No
+EMP1963,Sneha Das,51.0,Male,Engg,Master's,2025-09-09,13.0,"₹1,171,929",3.0,No
+EMP1964,Rahul Nair,41.0,Male,HR,PhD,2021-02-05,14.0,705706,3.0,No
+EMP1965,Neha Nair,45.0,male,,bachelors,24/05/2025,10.0,1066369,1.0,No
+EMP1966,Karan Joshi,44.0,M,Human Resources,Bachelor's,20/10/2015,0.0,1672649,3.0,No
+EMP1967,Aarav Das,28.0,Female,hr,Bachelor's,2021-01-31,4.0,"₹870,337",4.0,Yes
+EMP1968,Neha Joshi,30.0,M,HR,Bachelor's,17/11/2025,2.0,1367977,3.0,No
+EMP1969,Sneha Gupta,22.0,male,SALES,Bachelor's,2021-10-27,3.0,1084459,3.0,No
+EMP1970,Sneha Kumar,47.0,M,Engineering,Diploma,2021-10-11,14.0,1777286,3.0,No
+EMP1971,Karan Kumar,59.0,Female,Finance,Master's,2025-03-18,14.0,640690,4.0,No
+EMP1972,Aarav Joshi,59.0,F,Engineering,Bachelor's,"Mar 03, 2016",12.0,1388646,4.0,Yes
+EMP1973,Neha Nair,43.0,Female,SALES,Bachelor's,2023-02-20,7.0,559496,3.0,N
+EMP1974,Ananya Kumar,31.0,Female,HR,Master's,2015-04-17,6.0,1042698,2.0,No
+EMP1975,Vikram Kumar,27.0,Male,Finance,Master's,2024-11-28,10.0,956782,3.0,Yes
+EMP1976,Rahul Das,38.0,Female,Marketing,Bachelor's,"Feb 16, 2024",4.0,658710,5.0,N
+EMP1977,Rahul Das,59.0,Male,hr,bachelors,2025-12-06,1.0,,3.0,No
+EMP1978,Meera Das,45.0,M,Engg,Master's,2018-05-10,5.0,1526855,3.0,No
+EMP1979,Rahul Das,31.0,Female,Finance,Bachelor's,2025-12-18,10.0,431991,3.0,No
+EMP1980,Meera Joshi,29.0,F,,Diploma,21/08/2026,5.0,,3.0,No
+EMP1981,Aarav Das,42.0,Male,,Bachelor's,2024-03-22,9.0,1688733,4.0,yes
+EMP1982,Vikram Gupta,27.0,Female,HR,Diploma,2017-06-14,9.0,1450708,3.0,No
+EMP1983,Priya Joshi,42.0,Female,Marketing,bachelors,2025-09-10,13.0,605069,2.0,No
+EMP1984,Rohan Gupta,45.0,Male,HR,Master's,"Jun 09, 2019",10.0,835714,2.0,No
+EMP1985,Karan Das,54.0,Male,Operations,Master's,2025-07-30,5.0,1033444,3.0,No
+EMP1986,Rahul Verma,39.0,Male,SALES,Bachelor's,11/04/2021,13.0,1026503,5.0,No
+EMP1987,Rohan Gupta,49.0,Male,engineering,Diploma,"Oct 17, 2018",8.0,1490203,3.0,No
+EMP1988,Neha Sharma,53.0,Male,Finance,Master's,"Sep 04, 2025",10.0,"₹472,772",4.0,No
+EMP1989,Karan Verma,33.0,Male,Human Resources,Master's,2024-11-01,7.0,1627991,4.0,No
+EMP1990,Vikram Sharma,48.0,Male,Finance,Diploma,"Aug 30, 2021",7.0,1326230,3.0,yes
+EMP1991,Rohan Verma,31.0,Female,SALES,bachelors,2022-09-07,0.0,1015582,1.0,No
+EMP1992,Aarav Nair,53.0,Female,Sales,PhD,2024-04-06,4.0,1327469,2.0,No
+EMP1993,Vikram Sharma,47.0,Non-Binary,Engineering,Bachelor's,"Jul 25, 2018",6.0,1657589,4.0,No
+EMP1994,Ananya Singh,46.0,M,Operations,bachelors,2017-01-28,5.0,1414692,3.0,No
+EMP1995,Rohan Nair,32.0,Female,Engg,Master's,2017-01-16,4.0,1056412,3.0,No
+EMP1996,Neha Mehta,44.0,F,Marketing,Diploma,2016-08-15,7.0,1054177,3.0,N
+EMP1997,Rahul Mehta,55.0,Female,engineering,Master's,26/11/2022,2.0,INR 583982,4.0,No
+EMP1998,Priya Patel,44.0,M,hr,Bachelor's,2026-04-04,5.0,555383,2.0,No
+EMP1999,Karan Singh,50.0,Female,hr,Bachelor's,04/12/2017,14.0,641799,3.0,No
+EMP2000,Priya Patel,52.0,Male,hr,Master's,"Jan 21, 2024",4.0,538874,3.0,No
+EMP1522,Sneha Mehta,48.0,M,SALES,Master's,2017-12-16,10.0,INR 1515161,4.0,NO
+EMP1738,Rahul Patel,36.0,Female,HR,Bachelor's,2016-01-29,11.0,906831,2.0,No
+EMP1741,Karan Verma,38.0,M,Finance,Bachelor's,16/08/2024,7.0,"₹770,531",3.0,No
+EMP1661,Aarav Joshi,36.0,Male,hr,Bachelor's,08/11/2015,2.0,1280777,4.0,No
+EMP1412,Vikram Kumar,35.0,Female,Sales,Bachelor's,20/05/2024,14.0,1329359,4.0,No
+EMP1679,Karan Gupta,22.0,Male,,Master's,2024-11-20,0.0,1165122,3.0,No
+EMP1627,Rahul Das,52.0,M,Finance ,Bachelor's,28/04/2023,9.0,1009297,2.0,No
+EMP1514,Aarav Kumar,39.0,Female,HR,PhD,2015-08-05,9.0,550015,3.0,No
+EMP1860,Neha Joshi,57.0,Female,Operations,PhD,30/11/2023,10.0,1187887,4.0,No
+EMP1137,Meera Nair,31.0,Female,Finance ,Bachelor's,2016-05-12,7.0,1018795,3.0,No
+EMP1812,Priya Kumar,33.0,Male,Finance,Bachelor's,2017-09-01,4.0,1227933,4.0,Yes
+EMP1077,Ananya Joshi,47.0,Female,Operations,Bachelor's,2020-05-01,11.0,1260294,3.0,No
+EMP1637,Priya Patel,24.0,Female,HR,Bachelor's,05/01/2016,14.0,,3.0,No
+EMP1974,Ananya Kumar,31.0,Female,HR,Master's,2015-04-17,6.0,1042698,2.0,No
+EMP1939,Aarav Sharma,33.0,Female,Engineering,Bachelor's,"Mar 16, 2022",1.0,505223,3.0,No
